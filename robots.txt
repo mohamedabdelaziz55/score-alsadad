@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedabdelaziz55.github.io/score-alsadad/sitemap.xml
