@@ -567,7 +567,7 @@ footer a{color:#fff}
     reset();
     flips.forEach((f, i) => timers.push(setTimeout(() => { f.className = 'good'; f.textContent = 'مُسوّى'; }, 500 + i * 650)));
     timers.push(setTimeout(() => { arc.style.strokeDashoffset = 12; needle.style.transform = 'rotate(62deg)'; }, 700));
-    timers.push(setTimeout(() => { gval.textContent = 'منتظم'; gval.style.color = 'var(--green)'; badge.className = 'badge good'; badge.textContent = 'منتظم'; }, 2600));
+    timers.push(setTimeout(() => { gval.textContent = 'ممتاز'; gval.style.color = 'var(--green)'; badge.className = 'badge good'; badge.textContent = 'منتظم'; }, 2600));
   }
   const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { play(); io.disconnect(); } }); }, { threshold: .45 });
   io.observe(report);
