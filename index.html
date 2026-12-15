@@ -540,14 +540,6 @@ footer a{color:#fff}
 
     const svc = val('service'), sec = val('sector');
     track('lead_submit', { service: svc.value, sector: sec.value, value: VALUE[sec.value] || 50, currency: 'SAR' });
-    // ===== Google Ads conversion: "Lead - فورم قيّم حالتك (الموقع)" =====
-    if (typeof gtag === 'function') {
-      gtag('event', 'conversion', {
-        send_to: 'AW-18636225713/R6mMCM2nkc0dELH5uLZF',
-        value: VALUE[sec.value] || 50,
-        currency: 'SAR'
-      });
-    }
 
     const msg = [
       'طلب تقييم جديد من الموقع',
@@ -563,7 +555,18 @@ footer a{color:#fff}
     const link = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
     const sendBtn = document.getElementById('sendWa');
     sendBtn.href = link;
-    sendBtn.addEventListener('click', () => track('lead_whatsapp_sent'), { once:true });
+    sendBtn.addEventListener('click', () => {
+      track('lead_whatsapp_sent', { service: svc.value, sector: sec.value, value: VALUE[sec.value] || 50 });
+      // ===== Google Ads conversion: "Lead - فورم قيّم حالتك (الموقع)" =====
+      // بتتبعت بس لما العميل يدوس "إرسال عبر واتساب"، عشان ما نحسبش إحالة لطلب ما وصلش للشركة
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+          send_to: 'AW-18636225713/R6mMCM2nkc0dELH5uLZF',
+          value: VALUE[sec.value] || 50,
+          currency: 'SAR'
+        });
+      }
+    }, { once:true });
     form.style.display = 'none';
     document.getElementById('done').style.display = 'block';
   });
