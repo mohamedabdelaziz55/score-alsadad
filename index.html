@@ -263,9 +263,9 @@ a{color:inherit}
 
       <div class="done" id="done" role="status">
         <div class="ok"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-        <h2>تم تجهيز طلبك</h2>
-        <p>اضغط الزر لإرسال بياناتك عبر واتساب، وسيتواصل معك مستشار خلال ساعات العمل.</p>
-        <a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener" style="width:100%">إرسال الطلب عبر واتساب</a>
+        <h2>تم إرسال طلبك ✅</h2>
+        <p>فتحنا لك واتساب برسالة جاهزة فيها بياناتك. اضغط إرسال هناك، وسيتواصل معك مستشار خلال ساعات العمل.</p>
+        <a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener" style="width:100%">واتساب ما فتحش؟ اضغط هنا</a>
       </div>
     </div>
   </div>
@@ -553,22 +553,30 @@ footer a{color:#fff}
     ].filter(Boolean).join('\n');
 
     const link = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    const value = VALUE[sec.value] || 50;
+
+    // ===== Google Ads conversion: "Lead - فورم قيّم حالتك (الموقع)" =====
+    // بتتبعت مع فتح واتساب على طول (خطوة واحدة بدل اتنين)
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {
+        send_to: 'AW-18636225713/R6mMCM2nkc0dELH5uLZF',
+        value: value,
+        currency: 'SAR',
+        transport_type: 'beacon'
+      });
+    }
+    track('lead_whatsapp_opened', { service: svc.value, sector: sec.value, value: value });
+
+    // شاشة "تم" مع زرار احتياطي لو واتساب ما فتحش
     const sendBtn = document.getElementById('sendWa');
     sendBtn.href = link;
-    sendBtn.addEventListener('click', () => {
-      track('lead_whatsapp_sent', { service: svc.value, sector: sec.value, value: VALUE[sec.value] || 50 });
-      // ===== Google Ads conversion: "Lead - فورم قيّم حالتك (الموقع)" =====
-      // بتتبعت بس لما العميل يدوس "إرسال عبر واتساب"، عشان ما نحسبش إحالة لطلب ما وصلش للشركة
-      if (typeof gtag === 'function') {
-        gtag('event', 'conversion', {
-          send_to: 'AW-18636225713/R6mMCM2nkc0dELH5uLZF',
-          value: VALUE[sec.value] || 50,
-          currency: 'SAR'
-        });
-      }
-    }, { once:true });
+    sendBtn.addEventListener('click', () => track('lead_whatsapp_retry'));
     form.style.display = 'none';
     document.getElementById('done').style.display = 'block';
+
+    // فتح واتساب على طول بالرسالة الجاهزة
+    const w = window.open(link, '_blank', 'noopener');
+    if (!w) { setTimeout(() => { location.href = link; }, 150); }
   });
 
   // ---------- أنيميشن التقرير الائتماني ----------
