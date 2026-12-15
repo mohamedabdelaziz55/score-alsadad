@@ -143,7 +143,8 @@ a{color:inherit}
     <div>
       <span class="pill"><i></i>مستشارون متاحون الآن · يومياً 9 ص – 11 م</span>
       <h1>من «متعثر» إلى <span class="hl">«ممتاز»</span> في سجلك الائتماني، بخطة واضحة ومتابعة حقيقية</h1>
-      <p class="lead">نراجع التزاماتك المتأخرة، نتواصل مع البنوك وشركات التمويل نيابةً عنك، ونرتّب لك حلاً يناسب دخلك حتى تُحدَّث بياناتك في سمة.</p>
+      <p class="lead">نسدّد ونسوّي التزاماتك المتأخرة مع البنوك وشركات التمويل نيابةً عنك حتى تُحدَّث بياناتك في سمة، ثم نساعدك في استخراج تمويل جديد يناسب دخلك.</p>
+      <ul class="hero-svcs" aria-label="خدماتنا"><li><a href="#services">سداد المتعثرات</a></li><li><a href="#services">رفع إيقاف الخدمات</a></li><li><a href="#services">تسوية وجدولة</a></li><li><a href="#services">استخراج تمويل جديد</a></li></ul>
       <ul class="trust">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 6 0v3"/></svg>سرية تامة</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4a8 8 0 1 0 5 13A6.5 6.5 0 0 1 15 4z"/></svg>متوافق مع الشريعة</li>
@@ -273,6 +274,57 @@ a{color:inherit}
     </div>
   </div>
 </section>
+<!-- ============ الخدمات (سداد + استخراج) ============ -->
+<style>
+.services{background:#fff;padding:clamp(56px,7vw,96px) 0;border-block:1px solid var(--line)}
+.sec-h{max-width:680px;margin-bottom:28px}
+.sec-h p{color:var(--muted);margin:0}
+.journey{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 34px;padding:16px 18px;border-radius:16px;background:var(--bg,#f4f6f4);border:1px solid var(--line)}
+.journey b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--brand);color:var(--gold);font-size:14px;margin-inline-end:8px}
+.journey span{display:flex;align-items:center;font-weight:600}
+.journey i{color:var(--gold);font-style:normal;font-size:20px}
+.sv-group{margin-top:30px}
+.sv-group>h3{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 16px}
+.sv-group>h3 small{font-size:14px;font-weight:500;color:var(--muted)}
+.sv-tag{padding:4px 12px;border-radius:99px;font-size:14px;background:var(--brand);color:var(--gold)}
+.sv-tag.alt{background:var(--gold);color:var(--brand)}
+.sv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sv-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sv{display:flex;flex-direction:column;gap:8px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s}
+.sv:hover{border-color:var(--gold);box-shadow:0 14px 30px rgba(11,46,40,.08);transform:translateY(-3px)}
+.sv .ic{width:48px;height:48px;border-radius:14px;background:var(--brand);color:var(--gold);display:grid;place-items:center}
+.sv .ic svg{width:24px;height:24px}
+.sv h3{margin:6px 0 0;font-size:18px;line-height:1.4}
+.sv p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.sv-go{margin-top:6px;font-weight:600;color:var(--brand-2,var(--brand));text-decoration:none}
+.sv-go:hover{text-decoration:underline}
+@media (max-width:980px){.sv-grid,.sv-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.sv-grid,.sv-grid.three{grid-template-columns:1fr}}
+.hero-svcs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.hero-svcs a{display:inline-block;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none}
+.hero-svcs a:hover{border-color:var(--gold)}
+</style>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-h"><span class="kicker">خدماتنا</span><h2>نسدّد متعثراتك… ثم نستخرج لك تمويلاً جديداً</h2><p>اختر الخدمة التي تحتاجها، أو ابدأ بتقييم حالتك ونحدد معك الحل الأنسب قبل أي التزام منك.</p></div>
+    <div class="journey" aria-label="رحلة العميل"><span><b>1</b>سداد وتسوية المتعثر</span><i aria-hidden="true">←</i><span><b>2</b>تحديث سجلك في سمة</span><i aria-hidden="true">←</i><span><b>3</b>استخراج تمويل جديد</span></div>
+    <div class="sv-group"><h3><span class="sv-tag">سداد</span>حل الالتزامات المتأخرة</h3>
+      <div class="sv-grid">
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h4"/></svg></div><h3>سداد المتعثرات ورفعها من سمة</h3><p>نتابع سداد وتسوية الالتزامات المسجلة عليك حتى تحدّث الجهة الدائنة بياناتك في سمة.</p><a class="sv-go" href="#check" data-service="simah">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6 M5 10v8 M10 10v8 M14 10v8 M19 10v8 M3 20h18"/></svg></div><h3>تسوية الالتزامات مع البنوك</h3><p>نتواصل مع البنك أو شركة التمويل للوصول إلى تسوية واضحة ومكتوبة تناسب دخلك.</p><a class="sv-go" href="#check" data-service="bank_default">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 5.8-1"/></svg></div><h3>رفع إيقاف الخدمات</h3><p>نعالج الالتزامات التي تسببت في إيقاف خدماتك (بما فيها التنفيذ) لتعيد تفعيلها.</p><a class="sv-go" href="#check" data-service="suspended_services">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16 M4 12h10 M4 17h6 M17 14l3 3-3 3"/></svg></div><h3>التفاوض والجدولة</h3><p>نفاوض على جدولة المبالغ المتأخرة أو تخفيضها متى كان ذلك ممكناً.</p><a class="sv-go" href="#check" data-service="settlement">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
+      </div>
+    </div>
+    <div class="sv-group"><h3><span class="sv-tag alt">استخراج</span>تمويل جديد بعد السداد</h3>
+      <div class="sv-grid three">
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></div><h3>استخراج تمويل جديد بعد السداد</h3><p>بعد تحديث سجلك نرتّب لك أنسب تمويل جديد حسب جهة عملك ودخلك.</p><a class="sv-go" href="#check" data-service="financing">اطّلع على حلول التمويل <span aria-hidden="true">←</span></a></article>
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></div><h3>تمويل الموظفين والعسكريين والمتقاعدين</h3><p>حلول للقطاع الحكومي والعسكري وشبه الحكومي والخاص والمتقاعدين.</p><a class="sv-go" href="#check" data-service="financing">اطّلع على حلول التمويل <span aria-hidden="true">←</span></a></article>
+        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10 M12 20V4 M19 20v-7 M3 20h18"/></svg></div><h3>استشارة وخطة مالية مجانية</h3><p>غير متأكد من وضعك؟ نراجع التزاماتك ونرسم لك خطة واضحة قبل أي خطوة.</p><a class="sv-go" href="#check" data-service="consulting">احجز استشارتك المجانية <span aria-hidden="true">←</span></a></article>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ============ شريط الأرقام: أرقام الشركة المعلنة في موقعها، تأكد منها قبل النشر ============ -->
 <style>
@@ -353,32 +405,7 @@ a{color:inherit}
   </div>
 </section>
 
-<!-- ============ الخدمات ============ -->
-<style>
-.services{background:#fff;padding:clamp(56px,7vw,96px) 0;border-block:1px solid var(--line)}
-.sec-h{max-width:640px;margin-bottom:34px}
-.sec-h p{color:var(--muted);margin:0}
-.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
-.svc article{display:flex;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
-.svc .ic{flex:none;width:48px;height:48px;border-radius:14px;background:var(--brand);color:var(--gold);display:grid;place-items:center}
-.svc .ic svg{width:24px;height:24px}
-.svc h3{margin:0 0 4px;font-size:19px}
-.svc p{margin:0;color:var(--muted);font-size:15.5px}
-@media (max-width:760px){.svc{grid-template-columns:1fr}}
-</style>
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">خدماتنا</span><h2>حلول لكل نوع من الالتزامات المتأخرة</h2><p>نحدد معك الحل الأنسب بعد مراجعة التزاماتك ودخلك، قبل أي التزام منك.</p></div>
-    <div class="svc">
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h4"/></svg></div><div><h3>رفع التعثرات من سمة</h3><p>نتابع تسوية الالتزامات المسجلة عليك حتى تحدّث الجهة الدائنة بياناتك في السجل الائتماني.</p></div></article>
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6 M5 10v8 M10 10v8 M14 10v8 M19 10v8 M3 20h18"/></svg></div><div><h3>تسوية الالتزامات البنكية</h3><p>نتواصل مع البنك أو شركة التمويل للوصول إلى تسوية واضحة ومكتوبة تناسب وضعك.</p></div></article>
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16 M4 12h10 M4 17h6 M17 14l3 3-3 3"/></svg></div><div><h3>التفاوض والجدولة</h3><p>نفاوض على جدولة أو تخفيض المبالغ المتأخرة متى كان ذلك ممكناً.</p></div></article>
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 5.8-1"/></svg></div><div><h3>رفع إيقاف الخدمات</h3><p>نعالج الالتزامات التي تسببت في إيقاف خدماتك لتتمكن من إعادة تفعيلها.</p></div></article>
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></div><div><h3>حلول تمويل مناسبة</h3><p>للموظفين الحكوميين والعسكريين وشبه الحكومي والقطاع الخاص والمتقاعدين.</p></div></article>
-      <article><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10 M12 20V4 M19 20v-7 M3 20h18"/></svg></div><div><h3>استشارة وخطة تعافٍ مالي</h3><p>خطة عملية لترتيب التزاماتك وتجنّب التعثر مستقبلاً.</p></div></article>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ كيف نعمل ============ -->
 <style>
@@ -579,6 +606,13 @@ footer a{color:#fff}
   // الأرقام بتتاخد من CONFIG، فلو الرقم اتغير يتغير في سطر واحد بس
   $$('.js-phone').forEach(a => { a.href = 'tel:' + CONFIG.phoneNumber; });
   $$('.js-wa').forEach(a => { a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsappNumber); });
+  // زرار الخدمة: ينزل للفورم ويختار الخدمة على طول
+  $$('.sv-go').forEach(a => a.addEventListener('click', () => {
+    const v = a.dataset.service;
+    track('service_card_click', { service: v });
+    const r = document.querySelector(`input[name="service"][value="${CSS.escape(v)}"]`);
+    if (r && !r.checked) setTimeout(() => r.click(), 350);
+  }));
   $$('.js-wa').forEach(a => a.addEventListener('click', () => track('whatsapp_click', { click_location: clickArea(a) })));
   $$('.js-phone').forEach(a => a.addEventListener('click', () => track('phone_click', { click_location: clickArea(a) })));
 
