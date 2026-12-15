@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ===================== Security =====================
+     CSP: بيحدد مين مسموح له يشغّل سكربت أو يحمّل ملفات في الصفحة.
+     أي سكربت من مكان غير اللي هنا (زي سكربت محقون من مهاجم) المتصفح هيمنعه. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://*.doubleclick.net https://*.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
 
 <!-- ===================== SEO ===================== -->
 <title>رفع التعثرات من سمة وتسوية الالتزامات المالية | اسكور السداد</title>
@@ -36,19 +42,14 @@
 {"@type":"Question","name":"هل تخدمون جميع مناطق المملكة؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نخدم العملاء في جميع مناطق المملكة، والتواصل يتم عبر الهاتف وواتساب."}}]}
 </script>
 
-<!-- ===================== Google Tag Manager =====================
-     حط ID الحاوية مكان GTM-XXXXXXX. طول ما هو كده الأحداث بتتسجل في dataLayer بس. -->
-<script>
-  window.GTM_ID='GTM-XXXXXXX';window.dataLayer=window.dataLayer||[];
-  if(window.GTM_ID!=='GTM-XXXXXXX'){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',window.GTM_ID);}
-</script>
+
 
 <!-- ===================== Google Ads tag (gtag.js) =====================
      رقم حساب Google Ads: AW-18636225713 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18636225713"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  function gtag(){ dataLayer.push(arguments); }
   gtag('js', new Date());
   gtag('config', 'AW-18636225713');
 </script>
@@ -239,23 +240,25 @@ a{color:inherit}
         <fieldset class="step" data-step="3" style="border:0;padding:0;margin:0">
           <legend class="q">أين نتواصل معك؟</legend>
           <label class="lb" for="name">الاسم الكامل <span class="req">*</span></label>
-          <input class="in" id="name" name="name" autocomplete="name">
+          <input class="in" id="name" name="name" autocomplete="name" maxlength="60" required>
           <div class="err" data-err="name">اكتب اسمك من فضلك</div>
           <div class="row2">
             <div>
               <label class="lb" for="mobile">رقم الجوال <span class="req">*</span></label>
-              <input class="in" id="mobile" name="mobile" inputmode="tel" placeholder="05xxxxxxxx" autocomplete="tel" dir="ltr" style="text-align:right">
+              <input class="in" id="mobile" name="mobile" type="tel" inputmode="tel" placeholder="05xxxxxxxx" autocomplete="tel" maxlength="14" dir="ltr" style="text-align:right" required>
             </div>
             <div>
               <label class="lb" for="city">المدينة</label>
-              <input class="in" id="city" name="city" placeholder="الرياض، جدة…">
+              <input class="in" id="city" name="city" placeholder="الرياض، جدة…" maxlength="40">
             </div>
           </div>
           <div class="err" data-err="mobile">رقم جوال سعودي صحيح يبدأ بـ 05 (10 أرقام)</div>
           <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_medium" id="utm_medium"><input type="hidden" name="utm_campaign" id="utm_campaign"><input type="hidden" name="utm_term" id="utm_term"><input type="hidden" name="gclid" id="gclid">
+          <!-- Honeypot: خانة مخفية عن البشر. البوتات بتملاها، فلو اتملت نتجاهل الطلب -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>اترك هذا الحقل فارغاً<input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
           <label class="consent"><input type="checkbox" id="consent"> أوافق على تواصل الفريق معي بخصوص طلبي، مع الحفاظ على سرية بياناتي.</label>
           <div class="err" data-err="consent">نحتاج موافقتك للتواصل معك</div>
-          <div class="wz-nav"><button type="button" class="btn back js-back">رجوع</button><button type="submit" class="btn btn-gold">أرسل الطلب</button></div>
+          <div class="wz-nav"><button type="button" class="btn back js-back">رجوع</button><button type="submit" class="btn btn-gold" id="submitBtn">أرسل الطلب</button></div>
         </fieldset>
 
         <p class="wz-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 6 0v3"/></svg>بياناتك مشفّرة ولا تُشارك مع أي طرف دون موافقتك</p>
@@ -468,140 +471,266 @@ footer a{color:#fff}
 </div>
 
 <script>
-{
-  const WA = '966507640903';
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // ---------- UTM + gclid ----------
-  const KEYS = ['utm_source','utm_medium','utm_campaign','utm_term','gclid'];
-  const qs = new URLSearchParams(location.search);
-  const attr = {};
-  KEYS.forEach(k => {
-    let v = qs.get(k);
-    if (v) { try { sessionStorage.setItem(k, v); } catch(e){} }
-    else { try { v = sessionStorage.getItem(k) || ''; } catch(e){ v = ''; } }
-    attr[k] = v;
-    const el = document.getElementById(k); if (el) el.value = v;
+'use strict';
+(() => {
+  /* =====================================================================
+     1) CONFIG: كل الإعدادات في مكان واحد. لو حاجة اتغيرت، تتغير هنا بس
+     ===================================================================== */
+  const CONFIG = Object.freeze({
+    whatsappNumber: '966507640903',
+    ads: Object.freeze({
+      id: 'AW-18636225713',
+      leadLabel: 'R6mMCM2nkc0dELH5uLZF',          // إحالة: Lead - فورم قيّم حالتك (الموقع)
+      currency: 'SAR'
+    }),
+    // قيمة كل عميل حسب القطاع (بتتبعت لجوجل عشان يتعلم مين الأهم)
+    sectorValue: Object.freeze({ government: 150, military: 150, semi_government: 120, retired: 100, private: 80, other: 50 }),
+    defaultValue: 50,
+    attributionKeys: Object.freeze(['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid']),
+    limits: Object.freeze({ name: 60, city: 40, param: 100 })
   });
-  const track = (event, extra) => {
-    const p = Object.assign({ event }, attr, extra || {});
-    window.dataLayer.push(p);
-    console.log('[dataLayer]', p);
+
+  /* =====================================================================
+     2) HELPERS: تنضيف وتأمين أي نص جاي من المستخدم أو من اللينك
+     ===================================================================== */
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+  // يشيل الرموز الخفية وأوامر الاتجاه (اللي بتستخدم في التلاعب بالنص) ويقصّ الطول
+  const clean = (value, max) => String(value ?? '')
+    .normalize('NFKC')
+    .replace(/[\u0000-\u001F\u007F-\u009F​-‏‪-‮⁦-⁩﻿]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, max);
+
+  // قيم UTM / gclid: بنسمح بحروف وأرقام ورموز بسيطة بس، أي حاجة تانية بتترفض
+  const safeParam = (value, key) => {
+    const v = clean(value, CONFIG.limits.param);
+    const pattern = key === 'gclid' ? /^[A-Za-z0-9_-]+$/ : /^[\p{L}\p{N} _.\-]+$/u;
+    return pattern.test(v) ? v : '';
   };
-  const where = a => { const s = a.closest('header,footer,.mbar,.cta,.hero'); return s ? s.className.split(' ')[0] || s.tagName.toLowerCase() : 'page'; };
-  document.querySelectorAll('.js-wa').forEach(a => a.addEventListener('click', () => track('whatsapp_click', { click_location: where(a) })));
-  document.querySelectorAll('.js-phone').forEach(a => a.addEventListener('click', () => track('phone_click', { click_location: where(a) })));
 
-  // ---------- فورم الخطوات ----------
-  // قيمة تقديرية لكل قطاع تتبعت لجوجل (عدّلها مع الشركة)
-  const VALUE = { government:150, military:150, semi_government:120, retired:100, private:80, other:50 };
-  const form = document.getElementById('leadForm');
-  const steps = [...form.querySelectorAll('.step')];
-  const bar = document.getElementById('wzBar'), count = document.getElementById('wzCount');
-  let cur = 1, started = false;
+  // يحوّل الأرقام العربية لإنجليزي ويوحّد شكل الجوال السعودي لـ 05xxxxxxxx
+  const normalizeMobile = (raw) => {
+    const digits = String(raw ?? '')
+      .replace(/[٠-٩]/g, d => d.charCodeAt(0) - 0x0660)
+      .replace(/[۰-۹]/g, d => d.charCodeAt(0) - 0x06F0)
+      .replace(/\D/g, '');
+    return digits.replace(/^(00966|966)/, '0');
+  };
+  const isSaudiMobile = (m) => /^05\d{8}$/.test(m);
 
-  const err = (k, on) => { const e = form.querySelector('[data-err="'+k+'"]'); if (e) e.classList.toggle('on', on); return on; };
-  const val = n => { const c = form.querySelector('[name="'+n+'"]:checked'); return c ? c : null; };
+  const storage = {
+    get(k) { try { return sessionStorage.getItem(k) || ''; } catch { return ''; } },
+    set(k, v) { try { sessionStorage.setItem(k, v); } catch { /* private mode */ } }
+  };
 
-  function show(n){
-    cur = n;
-    steps.forEach(s => s.classList.toggle('on', +s.dataset.step === n));
-    bar.style.width = (n/3*100) + '%';
-    count.textContent = 'الخطوة ' + n + ' من 3';
-    track('form_step_view', { form_step: n });
-    const first = steps[n-1].querySelector('input:not([type=hidden]),select');
-    if (first && n === 3) first.focus({ preventScroll:true });
-  }
-  function validStep(n){
-    if (n === 1) return !err('service', !val('service'));
-    if (n === 2) return !err('sector', !val('sector'));
-    return true;
-  }
-  form.addEventListener('change', e => {
-    if (!started) { started = true; track('form_start'); }
-    if (e.target.type === 'radio') {
-      err(e.target.name, false);
-      // انتقال تلقائي بعد اختيار المربع، أسرع للعميل
-      setTimeout(() => { if (cur < 3 && validStep(cur)) { track('form_step_complete', { form_step: cur }); show(cur + 1); } }, 260);
+  /* =====================================================================
+     3) ATTRIBUTION: نقرا UTM و gclid من اللينك ونحفظهم طول الزيارة
+     ===================================================================== */
+  const attribution = (() => {
+    const params = new URLSearchParams(location.search);
+    const data = {};
+    for (const key of CONFIG.attributionKeys) {
+      const fromUrl = safeParam(params.get(key), key);
+      if (fromUrl) storage.set(key, fromUrl);
+      data[key] = fromUrl || safeParam(storage.get(key), key);
+      const hidden = document.getElementById(key);
+      if (hidden) hidden.value = data[key];
     }
-  });
-  form.querySelectorAll('.js-next').forEach(b => b.addEventListener('click', () => { if (validStep(cur)) { track('form_step_complete', { form_step: cur }); show(cur + 1); } }));
-  form.querySelectorAll('.js-back').forEach(b => b.addEventListener('click', () => show(cur - 1)));
+    return Object.freeze(data);
+  })();
 
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const name = form.elements['name'].value.trim();
-    const mobile = form.mobile.value.replace(/[\s-]/g,'').replace(/^\+?966/,'0');
-    let bad = false;
-    bad = err('name', name.length < 3) || bad;
-    bad = err('mobile', !/^05\d{8}$/.test(mobile)) || bad;
-    bad = err('consent', !document.getElementById('consent').checked) || bad;
-    if (bad) { track('form_error', { form_step: 3 }); return; }
+  /* =====================================================================
+     4) TRACKING: كل الأحداث بتعدي من هنا. ممنوع نبعت اسم أو رقم جوال
+     ===================================================================== */
+  const track = (event, extra = {}) => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event, ...attribution, ...extra });
+  };
 
-    const svc = val('service'), sec = val('sector');
-    track('lead_submit', { service: svc.value, sector: sec.value, value: VALUE[sec.value] || 50, currency: 'SAR' });
+  const sendLeadConversion = (value) => {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', 'conversion', {
+      send_to: `${CONFIG.ads.id}/${CONFIG.ads.leadLabel}`,
+      value,
+      currency: CONFIG.ads.currency,
+      transport_type: 'beacon'   // يضمن وصول الإشارة حتى لو الصفحة اتقفلت وواتساب فتح
+    });
+  };
 
-    const msg = [
+  const clickArea = (el) => {
+    const area = el.closest('header, footer, .mbar, .cta, .hero');
+    return area ? (area.classList[0] || area.tagName.toLowerCase()) : 'page';
+  };
+  $$('.js-wa').forEach(a => a.addEventListener('click', () => track('whatsapp_click', { click_location: clickArea(a) })));
+  $$('.js-phone').forEach(a => a.addEventListener('click', () => track('phone_click', { click_location: clickArea(a) })));
+
+  /* =====================================================================
+     5) WHATSAPP: بناء رسالة الطلب (كل النصوص متنضفة ومتشفرة في اللينك)
+     ===================================================================== */
+  const buildWhatsAppLink = (lead) => {
+    const lines = [
       'طلب تقييم جديد من الموقع',
-      'الاسم: ' + name,
-      'الجوال: ' + mobile,
-      form.city.value.trim() ? 'المدينة: ' + form.city.value.trim() : '',
-      'الخدمة: ' + svc.dataset.t,
-      'جهة العمل: ' + sec.dataset.t,
-      form.salary.value ? 'الراتب: ' + form.salary.value : '',
-      attr.utm_campaign ? 'الحملة: ' + attr.utm_campaign : ''
-    ].filter(Boolean).join('\n');
+      `الاسم: ${lead.name}`,
+      `الجوال: ${lead.mobile}`,
+      lead.city && `المدينة: ${lead.city}`,
+      `الخدمة: ${lead.serviceLabel}`,
+      `جهة العمل: ${lead.sectorLabel}`,
+      lead.salary && `الراتب: ${lead.salary}`,
+      attribution.utm_campaign && `الحملة: ${attribution.utm_campaign}`
+    ].filter(Boolean);
+    return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+  };
 
-    const link = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
-    const value = VALUE[sec.value] || 50;
+  const openWhatsApp = (link) => {
+    const win = window.open(link, '_blank', 'noopener');
+    if (!win) setTimeout(() => { location.href = link; }, 150);   // لو المتصفح منع النافذة
+  };
 
-    // ===== Google Ads conversion: "Lead - فورم قيّم حالتك (الموقع)" =====
-    // بتتبعت مع فتح واتساب على طول (خطوة واحدة بدل اتنين)
-    if (typeof gtag === 'function') {
-      gtag('event', 'conversion', {
-        send_to: 'AW-18636225713/R6mMCM2nkc0dELH5uLZF',
-        value: value,
-        currency: 'SAR',
-        transport_type: 'beacon'
-      });
-    }
-    track('lead_whatsapp_opened', { service: svc.value, sector: sec.value, value: value });
+  /* =====================================================================
+     6) WIZARD: فورم الـ 3 خطوات
+     ===================================================================== */
+  const form = $('#leadForm');
+  if (form) {
+    const steps = $$('.step', form);
+    const bar = $('#wzBar');
+    const counter = $('#wzCount');
+    const submitBtn = $('#submitBtn');
+    const TOTAL = steps.length;
+    let current = 1;
+    let started = false;
+    let submitted = false;
 
-    // شاشة "تم" مع زرار احتياطي لو واتساب ما فتحش
-    const sendBtn = document.getElementById('sendWa');
-    sendBtn.href = link;
-    sendBtn.addEventListener('click', () => track('lead_whatsapp_retry'));
-    form.style.display = 'none';
-    document.getElementById('done').style.display = 'block';
+    const setError = (key, show) => {
+      const el = form.querySelector(`[data-err="${key}"]`);
+      if (el) el.classList.toggle('on', show);
+      return show;
+    };
+    const checked = (name) => form.querySelector(`input[name="${name}"]:checked`);
+    // نقبل بس القيم المعروفة (لو حد عدّل الـ HTML من المتصفح، القيمة المزيفة بتترفض)
+    const allowed = (input, list) => (input && list.includes(input.value) ? input : null);
+    const SERVICES = $$('input[name="service"]', form).map(i => i.value);
+    const SECTORS = Object.keys(CONFIG.sectorValue);
 
-    // فتح واتساب على طول بالرسالة الجاهزة
-    const w = window.open(link, '_blank', 'noopener');
-    if (!w) { setTimeout(() => { location.href = link; }, 150); }
-  });
+    const showStep = (n) => {
+      current = Math.min(Math.max(n, 1), TOTAL);
+      steps.forEach(s => s.classList.toggle('on', Number(s.dataset.step) === current));
+      bar.style.width = `${(current / TOTAL) * 100}%`;
+      counter.textContent = `الخطوة ${current} من ${TOTAL}`;
+      track('form_step_view', { form_step: current });
+      if (current === TOTAL) form.elements.name.focus({ preventScroll: true });
+    };
 
-  // ---------- أنيميشن التقرير الائتماني ----------
-  const report = document.getElementById('report');
-  const arc = document.getElementById('arc'), needle = document.getElementById('needle');
-  const badge = document.getElementById('badge'), gval = document.getElementById('gval');
-  const flips = [...report.querySelectorAll('[data-flip]')];
-  const timers = [];
-  function reset(){
-    timers.splice(0).forEach(clearTimeout);
-    arc.style.strokeDashoffset = 78; needle.style.transform = 'rotate(-50deg)';
-    badge.className = 'badge bad'; badge.textContent = 'متعثر';
-    gval.textContent = 'ضعيف'; gval.style.color = 'var(--red)';
-    flips.forEach(f => { f.className = 'bad'; f.textContent = 'متأخر'; });
+    const stepIsValid = (n) => {
+      if (n === 1) return !setError('service', !allowed(checked('service'), SERVICES));
+      if (n === 2) return !setError('sector', !allowed(checked('sector'), SECTORS));
+      return true;
+    };
+
+    const goNext = () => {
+      if (current < TOTAL && stepIsValid(current)) {
+        track('form_step_complete', { form_step: current });
+        showStep(current + 1);
+      }
+    };
+
+    form.addEventListener('change', (e) => {
+      if (!started) { started = true; track('form_start'); }
+      if (e.target.type === 'radio') {
+        setError(e.target.name, false);
+        setTimeout(goNext, 260);   // انتقال تلقائي بعد اختيار المربع
+      }
+    });
+    $$('.js-next', form).forEach(b => b.addEventListener('click', goNext));
+    $$('.js-back', form).forEach(b => b.addEventListener('click', () => showStep(current - 1)));
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (submitted) return;                        // منع الإرسال المكرر
+
+      // بوت ملأ الخانة المخفية؟ نتجاهل الطلب بهدوء
+      if (form.elements.website && form.elements.website.value) return;
+
+      const service = allowed(checked('service'), SERVICES);
+      const sector = allowed(checked('sector'), SECTORS);
+      const lead = {
+        name: clean(form.elements.name.value, CONFIG.limits.name),
+        mobile: normalizeMobile(form.elements.mobile.value),
+        city: clean(form.elements.city.value, CONFIG.limits.city),
+        salary: clean(form.elements.salary.value, 40),
+        serviceLabel: service ? clean(service.dataset.t, 60) : '',
+        sectorLabel: sector ? clean(sector.dataset.t, 30) : ''
+      };
+
+      let invalid = false;
+      if (!service) { invalid = true; showStep(1); setError('service', true); }
+      else if (!sector) { invalid = true; showStep(2); setError('sector', true); }
+      invalid = setError('name', lead.name.length < 3) || invalid;
+      invalid = setError('mobile', !isSaudiMobile(lead.mobile)) || invalid;
+      invalid = setError('consent', !$('#consent').checked) || invalid;
+      if (invalid) { track('form_error', { form_step: current }); return; }
+
+      submitted = true;
+      if (submitBtn) submitBtn.disabled = true;
+
+      const value = CONFIG.sectorValue[sector.value] ?? CONFIG.defaultValue;
+      const link = buildWhatsAppLink(lead);
+
+      // الأحداث: من غير أي بيانات شخصية
+      track('lead_whatsapp_opened', { service: service.value, sector: sector.value, value });
+      sendLeadConversion(value);
+
+      // شاشة "تم" + زرار احتياطي
+      const fallback = $('#sendWa');
+      fallback.href = link;
+      fallback.addEventListener('click', () => track('lead_whatsapp_retry'), { once: true });
+      form.hidden = true;
+      $('#done').style.display = 'block';
+
+      openWhatsApp(link);
+    });
   }
-  function play(){
-    reset();
-    flips.forEach((f, i) => timers.push(setTimeout(() => { f.className = 'good'; f.textContent = 'مُسوّى'; }, 500 + i * 650)));
-    timers.push(setTimeout(() => { arc.style.strokeDashoffset = 12; needle.style.transform = 'rotate(62deg)'; }, 700));
-    timers.push(setTimeout(() => { gval.textContent = 'ممتاز'; gval.style.color = 'var(--green)'; badge.className = 'badge good'; badge.textContent = 'منتظم'; }, 2600));
+
+  /* =====================================================================
+     7) CREDIT REPORT ANIMATION
+     ===================================================================== */
+  const report = $('#report');
+  if (report) {
+    const arc = $('#arc'), needle = $('#needle'), badge = $('#badge'), gval = $('#gval');
+    const flips = $$('[data-flip]', report);
+    const timers = [];
+    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
+
+    const reset = () => {
+      timers.splice(0).forEach(clearTimeout);
+      arc.style.strokeDashoffset = 78;
+      needle.style.transform = 'rotate(-50deg)';
+      badge.className = 'badge bad'; badge.textContent = 'متعثر';
+      gval.textContent = 'ضعيف'; gval.style.color = 'var(--red)';
+      flips.forEach(f => { f.className = 'bad'; f.textContent = 'متأخر'; });
+    };
+    const play = () => {
+      reset();
+      flips.forEach((f, i) => later(() => { f.className = 'good'; f.textContent = 'مُسوّى'; }, 500 + i * 650));
+      later(() => { arc.style.strokeDashoffset = 12; needle.style.transform = 'rotate(62deg)'; }, 700);
+      later(() => {
+        gval.textContent = 'ممتاز'; gval.style.color = 'var(--green)';
+        badge.className = 'badge good'; badge.textContent = 'منتظم';
+      }, 2600);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some(en => en.isIntersecting)) { play(); observer.disconnect(); }
+    }, { threshold: 0.45 });
+    observer.observe(report);
+    $('#replay')?.addEventListener('click', play);
   }
-  const io = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) { play(); io.disconnect(); } }); }, { threshold: .45 });
-  io.observe(report);
-  document.getElementById('replay').addEventListener('click', play);
-}
+
+  const year = $('#yr');
+  if (year) year.textContent = String(new Date().getFullYear());
+})();
 </script>
 </body>
 </html>
