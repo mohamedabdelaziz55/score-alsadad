@@ -1,0 +1,285 @@
+/* =========================================================
+   Score Alsadad – landing page styles
+   ========================================================= */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --c-brand: #0b2e2b;
+  --c-brand-2: #0f4a3f;
+  --c-gold: #d6a03c;
+  --c-whatsapp: #25d366;
+  --c-bg: #f5f7f5;
+  --c-surface: #ffffff;
+  --c-line: #e3e8e5;
+  --c-text: #13201d;
+  --c-muted: #5d6b66;
+  --c-on-brand-muted: #a9bdb6;
+  --c-error: #b3261e;
+
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --control-h: 46px;
+
+  --font: "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html,
+body { overflow-x: hidden; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--c-text);
+  background: var(--c-bg);
+}
+
+a { color: inherit; }
+
+h1,
+h2,
+h3 { line-height: 1.4; }
+
+h2 {
+  margin: 0 0 14px;
+  font-size: clamp(22px, 3.2vw, 28px);
+}
+
+.wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--control-h);
+  padding: 0 18px;
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn svg { width: 20px; height: 20px; }
+
+.btn--gold { background: var(--c-gold); color: var(--c-brand); }
+.btn--whatsapp { background: var(--c-whatsapp); color: #fff; }
+.btn--brand { background: var(--c-brand); color: #fff; }
+.btn--outline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, .5);
+}
+
+/* ---------- Header ---------- */
+.site-header { background: var(--c-brand); color: #fff; }
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo img { width: 38px; height: 38px; }
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .12em;
+  color: var(--c-gold);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 30px 0 40px;
+  background: var(--c-brand);
+  color: #fff;
+}
+
+.hero .wrap { max-width: 760px; text-align: center; }
+
+.hero h1 {
+  margin: 6px 0 12px;
+  font-size: clamp(26px, 4.4vw, 38px);
+  line-height: 1.35;
+}
+
+.hero h1 em { font-style: normal; color: var(--c-gold); }
+.hero__lead { margin: 0 0 16px; color: #d7e4df; }
+.hero__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+.btn--lg { min-height: 54px; padding: 0 26px; font-size: 17px; }
+
+.trust {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: var(--c-on-brand-muted);
+}
+
+.trust li::before { content: "✓ "; color: var(--c-gold); font-weight: 700; }
+
+/* ---------- Sections ---------- */
+.section { padding: 38px 0; }
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services li {
+  padding: 14px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+}
+
+.services h3 { margin: 0 0 4px; font-size: 17px; }
+.services p { margin: 0; font-size: 14.5px; color: var(--c-muted); }
+
+.steps {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  background: var(--c-surface);
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--c-brand);
+  color: var(--c-gold);
+  font-weight: 700;
+}
+
+.faq details {
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border: 1px solid var(--c-line);
+  border-radius: 12px;
+  background: var(--c-surface);
+}
+
+.faq summary { font-weight: 700; cursor: pointer; }
+.faq details p { margin: 8px 0 0; color: var(--c-muted); }
+
+.disclaimer {
+  margin: 0;
+  padding: 12px 16px;
+  border-inline-start: 4px solid var(--c-gold);
+  border-radius: var(--radius-sm);
+  background: var(--c-surface);
+  font-size: 14px;
+  color: var(--c-muted);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 22px 0 90px;
+  background: var(--c-brand);
+  color: var(--c-on-brand-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ---------- Sticky contact (desktop floating / mobile bar) ---------- */
+.fab {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fab a {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .2);
+}
+
+.fab svg { width: 26px; height: 26px; }
+.fab__whatsapp { background: var(--c-whatsapp); }
+.fab__call { background: var(--c-brand-2); }
+
+.mobile-bar {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 50;
+  display: none;
+  gap: 8px;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, .1);
+}
+
+.mobile-bar .btn { flex: 1; min-height: 48px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+  .services { grid-template-columns: 1fr; }
+  .header-call { display: none; }
+  .fab { display: none; }
+  .mobile-bar { display: flex; }
+  .site-footer { padding-bottom: 96px; }
+}

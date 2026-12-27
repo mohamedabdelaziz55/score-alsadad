@@ -1,0 +1,11 @@
+{
+  "name": "score-alsadad-landing",
+  "private": true,
+  "type": "module",
+  "description": "Static landing page for Score Alsadad (Google Ads + SEO). No build step.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "engines": { "node": ">=20" }
+}
