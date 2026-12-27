@@ -1,832 +1,255 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- ===================== Security =====================
-     CSP: بيحدد مين مسموح له يشغّل سكربت أو يحمّل ملفات في الصفحة.
-     أي سكربت من مكان غير اللي هنا (زي سكربت محقون من مهاجم) المتصفح هيمنعه. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://*.doubleclick.net https://*.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-
-<!-- ===================== SEO ===================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>سداد متعثرات سمة ورفع إيقاف الخدمات | اسكور السداد</title>
-<meta name="claude:search" content="Arabic right-to-left landing page for a Saudi debt-resolution and credit-record service. Visitors answer a three-step eligibility form with tap tiles that opens WhatsApp with their details, and see an animated credit report turning from defaulted to regular. Deep green and gold fintech style, like a lead-generation page for a financial consultancy.">
-<meta name="description" content="سداد متعثرات سمة وتسوية المديونيات ورفع إيقاف الخدمات، ثم استخراج تمويل جديد للموظفين والمتقاعدين والعسكريين. استشارة مجانية وسرية في جميع مناطق المملكة.">
-<meta name="keywords" content="سداد متعثرات سمة, تسديد متعثرات سمة, رفع التعثرات من سمة, رفع إيقاف الخدمات, إيقاف خدمات تنفيذ, سداد المديونيات, تسوية المديونيات, توحيد الالتزامات, سداد قروض, تسديد قروض, سداد القروض البنكية, استخراج تمويل جديد, تمويل المتقاعدين, تمويل الموظفين, تمويل العسكريين, تسديد القروض المتعثرة, سداد واستخراج, سداد تمويل الأفراد, تمويل بدون سمة, سداد متعثرات القطاع الخاص, سداد متعثرات العسكريين, سداد متعثرات سمة جدة, سداد متعثرات سمة مكة, سداد متعثرات سمة الدمام, سداد متعثرات سمة المدينة المنورة, رفع إيقاف الخدمات أبها, استخراج 36 راتب, تسديد 24 راتب الراجحي">
-<meta name="robots" content="index, follow">
-<!-- غيّر الرابط ده للدومين الحقيقي لما الموقع يترفع -->
+<meta name="description" content="سداد متعثرات سمة وسداد القروض والمديونيات ورفع إيقاف الخدمات، ثم استخراج تمويل جديد. استشارة مجانية وسرية في جميع مناطق المملكة.">
+<meta name="keywords" content="سداد متعثرات سمة, تسديد متعثرات سمة, رفع التعثرات من سمة, رفع إيقاف الخدمات, إيقاف خدمات تنفيذ, سداد المديونيات, تسوية المديونيات, توحيد الالتزامات, جدولة المديونية, سداد قروض, تسديد قروض, سداد القروض البنكية, استخراج تمويل جديد, تمويل المتقاعدين, تمويل الموظفين, تمويل العسكريين">
 <link rel="canonical" href="https://mohamedabdelaziz55.github.io/score-alsadad/">
 <link rel="alternate" hreflang="ar-SA" href="https://mohamedabdelaziz55.github.io/score-alsadad/">
-<link rel="alternate" hreflang="x-default" href="https://mohamedabdelaziz55.github.io/score-alsadad/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b2e2b">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
 <meta property="og:title" content="سداد متعثرات سمة ورفع إيقاف الخدمات | اسكور السداد">
-<meta property="og:description" content="سداد متعثرات سمة وتسوية المديونيات ورفع إيقاف الخدمات، ثم استخراج تمويل جديد للموظفين والمتقاعدين والعسكريين. استشارة مجانية وسرية في جميع مناطق المملكة.">
+<meta property="og:description" content="سداد المتعثرات والقروض والمديونيات ثم استخراج تمويل جديد. استشارة مجانية وسرية.">
 <meta property="og:url" content="https://mohamedabdelaziz55.github.io/score-alsadad/">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0b2e2b">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lg%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c8463a%22/%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23d6a03c%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234ad295%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2212%22%20fill%3D%22%230b2e2b%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2242%22%20height%3D%2242%22%20rx%3D%2211%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.08%22/%3E%3Cpath%20d%3D%22M10.5%2029.5a11.5%2011.5%200%200%201%2023%200%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%22.14%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M10.5%2029.5a11.5%2011.5%200%200%201%2021.2-6.2%22%20fill%3D%22none%22%20stroke%3D%22url%28%23lg%29%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M17.5%2028.2l3.6%203.4%207.4-8.4%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FinancialService","name":"اسكور السداد","url":"https://mohamedabdelaziz55.github.io/score-alsadad/","telephone":"+966507640903","email":"info@score-alsdad.com","areaServed":{"@type":"Country","name":"Saudi Arabia"},
-"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"23:00"}],
-"description":"استشارات مالية لرفع التعثرات من سمة وتسوية الالتزامات المتأخرة وحلول التمويل للموظفين والمتقاعدين."}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"هل الاستشارة الأولى مجانية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الاستشارة الأولى مجانية وبدون أي التزام. نراجع وضعك ونشرح لك الخيارات المتاحة قبل أي خطوة."}},
-{"@type":"Question","name":"كم تستغرق إزالة التعثر من سمة؟","acceptedAnswer":{"@type":"Answer","text":"المدة تختلف حسب نوع الالتزام والجهة الدائنة. بعد تسوية الالتزام تقوم الجهة بتحديث بياناتك لدى سمة وفق إجراءاتها المعتمدة."}},
-{"@type": "Question", "name": "هل تقدمون خدمة سداد قروض وتسديد القروض البنكية المتعثرة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، نراجع القروض والمديونيات المتأخرة لدى البنوك وشركات التمويل، ونتابع سدادها أو تسويتها مع الجهة الدائنة بخطة مكتوبة تناسب دخلك، بعد دراسة حالتك وقبل أي التزام منك."}},
-{"@type": "Question", "name": "هل يمكنني استخراج تمويل جديد بعد سداد المتعثرات؟", "acceptedAnswer": {"@type": "Answer", "text": "بعد سداد المتعثرات وتحديث بياناتك في سمة نساعدك في معرفة جهات التمويل المناسبة لجهة عملك ودخلك. الموافقة النهائية تعود لجهة التمويل وفق شروطها."}},
-{"@type": "Question", "name": "كيف يتم رفع إيقاف الخدمات؟", "acceptedAnswer": {"@type": "Answer", "text": "نحدد سبب الإيقاف (تنفيذ أو مديونية أو التزام متأخر)، ثم نتابع سداد أو تسوية الالتزام مع الجهة المعنية حتى يُرفع الإيقاف وفق إجراءاتها."}},
-{"@type": "Question", "name": "هل يوجد تمويل بدون سمة؟", "acceptedAnswer": {"@type": "Answer", "text": "أغلب جهات التمويل تراجع سجلك في سمة قبل الموافقة، لذلك الطريق الأوضح هو سداد المتعثرات أولاً وتحديث سجلك، ثم التقديم على تمويل جديد. نراجع حالتك ونوضح لك الخيارات المتاحة فعلاً."}},
-{"@type": "Question", "name": "هل تسددون التزامات الراجحي والأهلي وبنك الرياض؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، نتابع الالتزامات المتأخرة لدى جميع البنوك وشركات التمويل في المملكة، ومنها مصرف الراجحي والبنك الأهلي وبنك الرياض، بعد دراسة حالتك."}},
-{"@type":"Question","name":"هل بياناتي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نتعامل مع بياناتك بسرية تامة ولا نشاركها إلا مع الجهات اللازمة لمتابعة طلبك وبموافقتك."}},
-{"@type":"Question","name":"هل تخدمون جميع مناطق المملكة؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نخدم العملاء في جميع مناطق المملكة، والتواصل يتم عبر الهاتف وواتساب."}}]}
-</script>
-
-
-
-<!-- ===================== Google Ads tag (gtag.js) =====================
-     رقم حساب Google Ads: AW-18636225713 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://*.doubleclick.net https://*.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%230b2e2b'/%3E%3Cpath d='M10.5 29.5a11.5 11.5 0 0 1 21.2-6.2' fill='none' stroke='%23d6a03c' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18636225713"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', 'AW-18636225713');
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18636225713');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FinancialService","name":"اسكور السداد","url":"https://mohamedabdelaziz55.github.io/score-alsadad/","areaServed":{"@type":"Country","name":"Saudi Arabia"},"description":"سداد متعثرات سمة وسداد القروض والمديونيات ورفع إيقاف الخدمات واستخراج تمويل جديد."}
 </script>
-
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap">
-
 <style>
-/* VOICE: هادئ وواثق، زي مستشار مالي محترم مش إعلان صاخب
-   IDEA: التقرير الائتماني، الصفحة كلها بتحكي رحلة من "متعثر" لـ"منتظم"
-   PICTURE: كارت تقرير ائتماني متحرك + فورم خطوات هو الأداة الأساسية
-   COLOUR/TYPE: أخضر بترولي غامق + دهبي للأكشن، Readex Pro للعناوين و IBM Plex Arabic للنص
-   LAYOUT: هيرو مقسوم (رسالة + أداة)، بعدين شريط ثقة، قصة التقرير، الخدمات كقائمة، الخطوات، الأسئلة */
-:root{color-scheme:light;--bg:#f4f6f3;--card:#fff;--ink:#0c1b1a;--muted:#55635f;--line:#dde5e1;
-  --brand:#0b2e2b;--brand-2:#12514a;--brand-soft:#e7efec;--gold:#d6a03c;--gold-ink:#3a2700;--red:#c8463a;--green:#1f9a63;--wa:#1fa855;--r:16px}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;font:17px/1.75 "IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
-h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;text-wrap:balance}
+:root{--g:#0b2e2b;--g2:#0f4a3f;--gold:#d6a03c;--bg:#f5f7f5;--line:#e3e8e5;--muted:#5d6b66;--wa:#25d366}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;color:#13201d;background:var(--bg);line-height:1.75;font-size:16px}
 a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;padding:12px 22px;font:600 16px/1 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,.tile:focus-within{outline:3px solid rgba(214,160,60,.55);outline-offset:2px}
-.btn-gold{background:var(--gold);color:var(--gold-ink);box-shadow:0 8px 22px rgba(214,160,60,.32)}
-.btn-line{background:transparent;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--brand)}
-.btn-wa{background:var(--wa);color:#fff}
-.ico{width:20px;height:20px;flex:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header{background:var(--g);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:18px}
+.logo svg{width:38px;height:38px}
+.logo small{display:block;font-size:10px;letter-spacing:.12em;color:var(--gold);font-weight:600;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn svg{width:20px;height:20px}
+.b-gold{background:var(--gold);color:var(--g)}
+.b-wa{background:var(--wa);color:#fff}
+.b-line{border:1.5px solid rgba(255,255,255,.5);color:#fff;background:transparent}
+.hero{background:var(--g);color:#fff;padding:18px 0 34px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+h1{font-size:clamp(26px,4.4vw,38px);line-height:1.35;margin:6px 0 12px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:#d7e4df;margin:0 0 16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.note{font-size:13px;color:#a9bdb6;margin:14px 0 0}
+.card{background:#fff;color:#13201d;border-radius:18px;padding:20px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.card h2{font-size:20px;margin:0 0 4px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:14px}
+label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
+input,select{width:100%;height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;background:#fff}
+input:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.err{color:#b3261e;font-size:13px;min-height:18px;margin-top:4px}
+.card .btn{width:100%;margin-top:8px}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.done{display:none;text-align:center}
+.done h2{color:var(--g2)}
+section{padding:38px 0}
+h2{font-size:clamp(22px,3.2vw,28px);line-height:1.4;margin:0 0 14px}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.svc li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.svc h3{font-size:17px;margin:0 0 4px}
+.svc p{margin:0;color:var(--muted);font-size:14.5px}
+.steps{counter-reset:s;margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px 12px 16px;display:flex;gap:12px;align-items:center}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:var(--gold);display:grid;place-items:center;font-weight:700}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0;color:var(--muted)}
+.disc{font-size:14px;color:var(--muted);background:#fff;border-inline-start:4px solid var(--gold);border-radius:10px;padding:12px 16px;margin:0}
+footer{background:var(--g);color:#a9bdb6;font-size:13px;padding:22px 0 90px;text-align:center}
+.mbar{position:fixed;inset-inline:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+.mbar .btn{flex:1;min-height:48px}
+.mbar .b-call{background:var(--g);color:#fff}
+.fab{position:fixed;left:22px;bottom:22px;z-index:50;display:flex;flex-direction:column;gap:10px}
+.fab a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.fab svg{width:26px;height:26px}
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr;gap:18px}
+  .svc{grid-template-columns:1fr}
+  .top-call{display:none}
+  .mbar{display:flex}
+  .fab{display:none}
+  footer{padding-bottom:96px}
+}
 </style>
 </head>
 <body>
 
-<!-- ============ HEADER ============ -->
-<style>
-.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1 "Readex Pro",sans-serif;color:var(--brand)}
-.logo svg{width:42px;height:42px;filter:drop-shadow(0 4px 10px rgba(11,46,43,.25))}
-.logo small{display:block;font:600 10px/1.4 "Readex Pro",sans-serif;letter-spacing:.18em;color:var(--gold);margin-top:4px;direction:ltr;text-align:right}
-.nav{display:flex;gap:26px;font-size:15px;color:var(--muted)}
-.nav a{text-decoration:none}.nav a:hover{color:var(--brand)}
-.top-cta{display:flex;gap:10px}
-.top-cta .btn{min-height:42px;padding:10px 16px;font-size:15px}
-@media (max-width:900px){.nav{display:none}}
-@media (max-width:600px){.top-cta .btn-line{display:none}.top .wrap{height:62px}.logo{font-size:18px}.logo svg{width:38px;height:38px}}
-</style>
-<header class="top">
+<header>
   <div class="wrap">
-    <a href="#" class="logo" aria-label="اسكور السداد">
-      <svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8463a"/><stop offset=".45" stop-color="#d6a03c"/><stop offset="1" stop-color="#4ad295"/></linearGradient></defs><rect width="44" height="44" rx="12" fill="#0b2e2b"/><rect x="1" y="1" width="42" height="42" rx="11" fill="none" stroke="#ffffff" stroke-opacity=".08"/><path d="M10.5 29.5a11.5 11.5 0 0 1 23 0" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3.6" stroke-linecap="round"/><path d="M10.5 29.5a11.5 11.5 0 0 1 21.2-6.2" fill="none" stroke="url(#lg)" stroke-width="3.6" stroke-linecap="round"/><path d="M17.5 28.2l3.6 3.4 7.4-8.4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>اسكور السداد<small>SCORE ALSADAD</small></span>
-    </a>
-    <nav class="nav" aria-label="روابط الصفحة"><a href="#services">الخدمات</a><a href="#how">كيف نعمل</a><a href="#faq">الأسئلة الشائعة</a></nav>
-    <div class="top-cta">
-      <a class="btn btn-line js-phone" href="tel:+966507640903"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
-      <a class="btn btn-gold" href="#check">قيّم حالتك</a>
-    </div>
+    <a href="#" class="logo" aria-label="اسكور السداد"><svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8463a"/><stop offset=".45" stop-color="#d6a03c"/><stop offset="1" stop-color="#4ad295"/></linearGradient></defs><rect width="44" height="44" rx="12" fill="#0b2e2b"/><rect x="1" y="1" width="42" height="42" rx="11" fill="none" stroke="#ffffff" stroke-opacity=".08"/><path d="M10.5 29.5a11.5 11.5 0 0 1 23 0" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3.6" stroke-linecap="round"/><path d="M10.5 29.5a11.5 11.5 0 0 1 21.2-6.2" fill="none" stroke="url(#lg)" stroke-width="3.6" stroke-linecap="round"/><path d="M17.5 28.2l3.6 3.4 7.4-8.4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>اسكور السداد<small>SCORE ALSADAD</small></span></a>
+    <a class="btn b-line top-call js-phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
   </div>
 </header>
 
-<main>
-<!-- ============ HERO: الرسالة + فورم الخطوات ============ -->
-<style>
-.hero{background:radial-gradient(1200px 500px at 85% -10%,#17645b 0%,transparent 60%),linear-gradient(170deg,#0b2e2b 0%,#0e3b37 100%);color:#fff;padding:clamp(36px,6vw,72px) 0 clamp(48px,7vw,88px);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,56px);align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 14px;border-radius:999px;font-size:14px}
-.pill i{width:8px;height:8px;border-radius:50%;background:#4ad295;box-shadow:0 0 0 4px rgba(74,210,149,.2)}
-.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.2;margin:18px 0 16px;font-weight:700}
-.hero h1 .hl{background:linear-gradient(90deg,#f0c56e,#d6a03c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{font-size:clamp(17px,1.6vw,19px);color:rgba(255,255,255,.86);margin:0 0 26px;max-width:34em}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 28px;padding:0;list-style:none;font-size:15px;color:rgba(255,255,255,.9)}
-.trust li{display:flex;align-items:center;gap:8px}
-.trust svg{width:20px;height:20px;color:var(--gold)}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn-line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
-@media (max-width:960px){.hero .wrap{grid-template-columns:1fr}}
-@media (max-width:600px){
-  .hero{padding:22px 0 36px}
-  .hero h1{font-size:27px;line-height:1.35;margin:12px 0 10px}
-  .hero .lead{font-size:15.5px;margin-bottom:14px}
-  .pill{font-size:12.5px;padding:5px 12px}
-  .trust{gap:6px 16px;font-size:13.5px;margin-bottom:4px}
-  .trust svg{width:16px;height:16px}
-  .hero-ctas{display:none}
-  .hero .wrap{gap:20px}
-}
-</style>
-<section class="hero">
+<div class="hero">
   <div class="wrap">
     <div>
-      <span class="pill"><i></i>مستشارون متاحون الآن · يومياً 9 ص – 11 م</span>
-      <h1>من «متعثر» إلى <span class="hl">«ممتاز»</span><span class="h1-sub">سداد متعثرات سمة واستخراج تمويل جديد</span></h1>
-      <p class="lead">نسدّد ونسوّي التزاماتك المتأخرة مع البنوك وشركات التمويل نيابةً عنك حتى تُحدَّث بياناتك في سمة، ثم نساعدك في استخراج تمويل جديد يناسب دخلك.</p>
-      <ul class="hero-svcs" aria-label="خدماتنا"><li><a href="#services">سداد المتعثرات</a></li><li><a href="#services">رفع إيقاف الخدمات</a></li><li><a href="#services">تسوية وجدولة</a></li><li><a href="#services">استخراج تمويل جديد</a></li></ul>
-      <ul class="trust">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 6 0v3"/></svg>سرية تامة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4a8 8 0 1 0 5 13A6.5 6.5 0 0 1 15 4z"/></svg>متوافق مع الشريعة</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/></svg>استشارة أولى مجانية</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg>جميع مناطق المملكة</li>
-      </ul>
-      <div class="hero-ctas">
-        <a class="btn btn-wa js-wa" href="https://wa.me/966567076890?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.2z"/></svg>واتساب</a>
-        <a class="btn btn-line js-phone" href="tel:+966507640903"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
+      <h1>سداد متعثرات سمة والقروض <em>ثم استخراج تمويل جديد</em></h1>
+      <p class="lead">نسدّد ونسوّي التزاماتك المتأخرة مع البنوك وشركات التمويل، ونرفع إيقاف الخدمات، وبعدها نساعدك في تمويل جديد يناسب دخلك. استشارة مجانية وسرية.</p>
+      <div class="ctas">
+        <a class="btn b-wa js-wa" href="https://wa.me/966567076890?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>تواصل واتساب</a>
+        <a class="btn b-line js-phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
       </div>
+      <p class="note">نخدم الموظفين والعسكريين والمتقاعدين في جميع مناطق المملكة.</p>
     </div>
 
-    <!-- فورم الخطوات -->
-    <style>
-    .wizard{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(20px,2.6vw,30px);box-shadow:0 30px 70px rgba(0,0,0,.28),0 0 0 1px rgba(255,255,255,.06)}
-    .wz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-    .wz-count{background:var(--brand-soft);color:var(--brand);padding:4px 10px;border-radius:99px;font-weight:600}
-    .wz-head h2{margin:0;font-size:21px}
-    .wz-count{font-size:13.5px;color:var(--muted);white-space:nowrap}
-    .bar{height:6px;background:var(--brand-soft);border-radius:99px;overflow:hidden;margin-bottom:20px}
-    .bar span{display:block;height:100%;width:33.3%;background:linear-gradient(90deg,var(--gold),#e8b95a);border-radius:99px;transition:width .35s ease}
-    .step{display:none}.step.on{display:block;animation:in .3s ease}
-    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-    .q{font:600 17px/1.5 "Readex Pro",sans-serif;margin:0 0 12px}
-    .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
-    .tile{position:relative}
-    .tile input{position:absolute;opacity:0;inset:0;cursor:pointer}
-    .tile span{display:flex;align-items:center;gap:10px;min-height:56px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font-size:15.5px;font-weight:500;line-height:1.4;background:#fafcfb;transition:border-color .15s,background .15s}
-    .tile span::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #b9c7c2;transition:all .15s}
-    .tile input:checked+span{border-color:var(--brand-2);background:#eef6f3}
-    .tile input:checked+span::before{border:5px solid var(--brand-2)}
-    .tile:hover span{border-color:#a9bdb6}
-    label.lb{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
-    .req{color:var(--red)}
-    .in{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fafcfb;color:var(--ink);margin-bottom:12px}
-    .in:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(18,81,74,.12)}
-    .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-    .err{display:none;color:var(--red);font-size:13.5px;margin:-4px 0 10px}
-    .err.on{display:block}
-    .consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);margin:4px 0 16px;cursor:pointer}
-    .consent input{width:18px;height:18px;margin-top:4px;flex:none;accent-color:var(--brand-2)}
-    .wz-nav{display:flex;gap:10px}
-    .wz-nav .btn{flex:1}
-    .wz-nav .back{flex:0 0 auto;background:var(--brand-soft);color:var(--brand)}
-    .wz-foot{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:var(--muted);margin:14px 0 0}
-    .wz-foot svg{width:14px;height:14px}
-    .done{display:none;text-align:center;padding:18px 4px}
-    .done .ok{width:68px;height:68px;border-radius:50%;background:#e4f5ec;color:var(--green);display:grid;place-items:center;margin:0 auto 14px}
-    .done h2{margin:0 0 6px;font-size:22px}
-    .done p{color:var(--muted);margin:0 0 18px;font-size:15.5px}
-    @media (max-width:600px){.wizard{border-radius:18px}.wz-head h2{font-size:18px}.q{font-size:16px}.tile span{min-height:50px;padding:10px 12px;font-size:14.5px;gap:8px}.tile span::before{width:16px;height:16px}}
-@media (max-width:360px){.tiles{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
-    </style>
-    <div class="wizard" id="check">
-      <form id="leadForm" novalidate>
-        <div class="wz-head"><h2>قيّم حالتك مجاناً في 30 ثانية</h2><span class="wz-count" id="wzCount">الخطوة 1 من 3</span></div>
-        <div class="bar" aria-hidden="true"><span id="wzBar"></span></div>
-
-        <!-- الخطوة 1 -->
-        <fieldset class="step on" data-step="1" style="border:0;padding:0;margin:0">
-          <legend class="q">ما الذي تحتاج المساعدة فيه؟</legend>
-          <div class="tiles">
-            <label class="tile"><input type="radio" name="service" value="simah" data-t="رفع التعثر من سمة"><span>رفع التعثر من سمة</span></label>
-            <label class="tile"><input type="radio" name="service" value="bank_default" data-t="تسوية التزام متأخر مع بنك"><span>التزام متأخر مع بنك</span></label>
-            <label class="tile"><input type="radio" name="service" value="settlement" data-t="تسوية أو جدولة الالتزامات"><span>تسوية أو جدولة</span></label>
-            <label class="tile"><input type="radio" name="service" value="suspended_services" data-t="رفع إيقاف الخدمات"><span>رفع إيقاف الخدمات</span></label>
-            <label class="tile"><input type="radio" name="service" value="financing" data-t="حلول تمويل"><span>حلول تمويل</span></label>
-            <label class="tile"><input type="radio" name="service" value="consulting" data-t="استشارة مالية عامة"><span>غير متأكد، أريد استشارة</span></label>
-          </div>
-          <div class="err" data-err="service">اختر الخدمة للمتابعة</div>
-          <div class="wz-nav"><button type="button" class="btn btn-gold js-next">التالي</button></div>
-        </fieldset>
-
-        <!-- الخطوة 2 -->
-        <fieldset class="step" data-step="2" style="border:0;padding:0;margin:0">
-          <legend class="q">ما جهة عملك؟</legend>
-          <div class="tiles">
-            <label class="tile"><input type="radio" name="sector" value="government" data-t="حكومي"><span>حكومي</span></label>
-            <label class="tile"><input type="radio" name="sector" value="military" data-t="عسكري"><span>عسكري</span></label>
-            <label class="tile"><input type="radio" name="sector" value="semi_government" data-t="شبه حكومي"><span>شبه حكومي</span></label>
-            <label class="tile"><input type="radio" name="sector" value="private" data-t="قطاع خاص"><span>قطاع خاص</span></label>
-            <label class="tile"><input type="radio" name="sector" value="retired" data-t="متقاعد"><span>متقاعد</span></label>
-            <label class="tile"><input type="radio" name="sector" value="other" data-t="أخرى"><span>أخرى</span></label>
-          </div>
-          <div class="err" data-err="sector">اختر جهة العمل</div>
-          <label class="lb" for="salary">الراتب الصافي التقريبي (اختياري)</label>
-          <select class="in" id="salary" name="salary">
-            <option value="">اختر</option><option>أقل من 5,000 ريال</option><option>5,000 – 10,000 ريال</option><option>10,000 – 15,000 ريال</option><option>أكثر من 15,000 ريال</option>
-          </select>
-          <div class="wz-nav"><button type="button" class="btn back js-back">رجوع</button><button type="button" class="btn btn-gold js-next">التالي</button></div>
-        </fieldset>
-
-        <!-- الخطوة 3 -->
-        <fieldset class="step" data-step="3" style="border:0;padding:0;margin:0">
-          <legend class="q">أين نتواصل معك؟</legend>
-          <label class="lb" for="name">الاسم الكامل <span class="req">*</span></label>
-          <input class="in" id="name" name="name" autocomplete="name" maxlength="60" required>
-          <div class="err" data-err="name">اكتب اسمك من فضلك</div>
-          <div class="row2">
-            <div>
-              <label class="lb" for="mobile">رقم الجوال <span class="req">*</span></label>
-              <input class="in" id="mobile" name="mobile" type="tel" inputmode="tel" placeholder="05xxxxxxxx" autocomplete="tel" maxlength="14" dir="ltr" style="text-align:right" required>
-            </div>
-            <div>
-              <label class="lb" for="city">المدينة</label>
-              <input class="in" id="city" name="city" placeholder="الرياض، جدة…" maxlength="40">
-            </div>
-          </div>
-          <div class="err" data-err="mobile">رقم جوال سعودي صحيح يبدأ بـ 05 (10 أرقام)</div>
-          <input type="hidden" name="utm_source" id="utm_source"><input type="hidden" name="utm_medium" id="utm_medium"><input type="hidden" name="utm_campaign" id="utm_campaign"><input type="hidden" name="utm_term" id="utm_term"><input type="hidden" name="gclid" id="gclid">
-          <!-- Honeypot: خانة مخفية عن البشر. البوتات بتملاها، فلو اتملت نتجاهل الطلب -->
-          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>اترك هذا الحقل فارغاً<input type="text" name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
-          <label class="consent"><input type="checkbox" id="consent"> أوافق على تواصل الفريق معي بخصوص طلبي، مع الحفاظ على سرية بياناتي.</label>
-          <div class="err" data-err="consent">نحتاج موافقتك للتواصل معك</div>
-          <div class="wz-nav"><button type="button" class="btn back js-back">رجوع</button><button type="submit" class="btn btn-gold" id="submitBtn">أرسل الطلب</button></div>
-        </fieldset>
-
-        <p class="wz-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 6 0v3"/></svg>بياناتك مشفّرة ولا تُشارك مع أي طرف دون موافقتك</p>
+    <div class="card" id="check">
+      <form id="lead" novalidate>
+        <h2>قيّم حالتك مجاناً</h2>
+        <p>اكتب بياناتك ونتواصل معك على واتساب.</p>
+        <label for="name">الاسم</label>
+        <input id="name" name="name" autocomplete="name" maxlength="60" required>
+        <label for="mobile">رقم الجوال</label>
+        <input id="mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" maxlength="14" required dir="ltr">
+        <label for="service">الخدمة المطلوبة</label>
+        <select id="service" name="service" required>
+          <option value="">اختر الخدمة</option>
+          <option value="simah">سداد متعثرات سمة</option>
+          <option value="bank_default">سداد قروض أو مديونيات</option>
+          <option value="suspended_services">رفع إيقاف الخدمات</option>
+          <option value="financing">تمويل جديد</option>
+          <option value="consulting">استشارة</option>
+        </select>
+        <label for="sector">جهة العمل</label>
+        <select id="sector" name="sector" required>
+          <option value="">اختر جهة العمل</option>
+          <option value="government">حكومي</option>
+          <option value="military">عسكري</option>
+          <option value="semi_government">شبه حكومي</option>
+          <option value="private">قطاع خاص</option>
+          <option value="retired">متقاعد</option>
+          <option value="other">أخرى</option>
+        </select>
+        <div class="hp" aria-hidden="true"><label for="website">الموقع</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="gclid">
+        <div class="err" id="err" role="alert"></div>
+        <button class="btn b-gold" id="submitBtn" type="submit">أرسل وتواصل عبر واتساب</button>
       </form>
-
-      <div class="done" id="done" role="status">
-        <div class="ok"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="done" id="done" aria-live="polite">
         <h2>تم إرسال طلبك ✅</h2>
-        <p>فتحنا لك واتساب برسالة جاهزة فيها بياناتك. اضغط إرسال هناك، وسيتواصل معك مستشار خلال ساعات العمل.</p>
-        <a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener" style="width:100%">واتساب ما فتحش؟ اضغط هنا</a>
+        <p>فتحنا لك واتساب برسالة جاهزة، اضغط إرسال وسنرد عليك قريباً.</p>
+        <a class="btn b-wa" id="sendWa" href="#" target="_blank" rel="noopener">واتساب ما فتحش؟ اضغط هنا</a>
       </div>
     </div>
   </div>
-</section>
-<!-- ============ الخدمات (سداد + استخراج) ============ -->
-<style>
-.services{background:#fff;padding:clamp(56px,7vw,96px) 0;border-block:1px solid var(--line)}
-.sec-h{max-width:680px;margin-bottom:28px}
-.sec-h p{color:var(--muted);margin:0}
-.journey{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 34px;padding:16px 18px;border-radius:16px;background:var(--bg,#f4f6f4);border:1px solid var(--line)}
-.journey b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--brand);color:var(--gold);font-size:14px;margin-inline-end:8px}
-.journey span{display:flex;align-items:center;font-weight:600}
-.journey i{color:var(--gold);font-style:normal;font-size:20px}
-.sv-group{margin-top:30px}
-.sv-group>h3{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 16px}
-.sv-group>h3 small{font-size:14px;font-weight:500;color:var(--muted)}
-.sv-tag{padding:4px 12px;border-radius:99px;font-size:14px;background:var(--brand);color:var(--gold)}
-.sv-tag.alt{background:var(--gold);color:var(--brand)}
-.sv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.sv-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.sv{display:flex;flex-direction:column;gap:8px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s}
-.sv:hover{border-color:var(--gold);box-shadow:0 14px 30px rgba(11,46,40,.08);transform:translateY(-3px)}
-.sv .ic{width:48px;height:48px;border-radius:14px;background:var(--brand);color:var(--gold);display:grid;place-items:center}
-.sv .ic svg{width:24px;height:24px}
-.sv h3{margin:6px 0 0;font-size:18px;line-height:1.4}
-.sv p{margin:0;color:var(--muted);font-size:15px;flex:1}
-.sv-go{margin-top:6px;font-weight:600;color:var(--brand-2,var(--brand));text-decoration:none}
-.sv-go:hover{text-decoration:underline}
-@media (max-width:980px){.sv-grid,.sv-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.sv-grid,.sv-grid.three{grid-template-columns:1fr}}
-.hero-svcs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.hero-svcs a{display:inline-block;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none}
-.hero-svcs a:hover{border-color:var(--gold)}
-</style>
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">خدماتنا</span><h2>سداد متعثرات سمة والقروض البنكية… ثم استخراج تمويل جديد</h2><p>اختر الخدمة التي تحتاجها، أو ابدأ بتقييم حالتك ونحدد معك الحل الأنسب قبل أي التزام منك.</p></div>
-    <div class="journey" aria-label="رحلة العميل"><span><b>1</b>سداد وتسوية المتعثر</span><i aria-hidden="true">←</i><span><b>2</b>تحديث سجلك في سمة</span><i aria-hidden="true">←</i><span><b>3</b>استخراج تمويل جديد</span></div>
-    <div class="sv-group"><h3><span class="sv-tag">سداد</span>سداد المتعثرات والقروض والمديونيات</h3>
-      <div class="sv-grid">
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h4"/></svg></div><h3>سداد المتعثرات ورفعها من سمة</h3><p>حل متعثرات سمة وتسديد متعثرات سمة: نتابع سداد الالتزامات المسجلة عليك ورفع التعثرات من سمة حتى تحديث سجل سمة لدى الجهة الدائنة.</p><a class="sv-go" href="#check" data-service="simah">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6 M5 10v8 M10 10v8 M14 10v8 M19 10v8 M3 20h18"/></svg></div><h3>سداد القروض البنكية والمديونيات</h3><p>سداد المديونيات وتسوية المديونيات المتأخرة مع البنك أو شركة التمويل بخطة واضحة ومكتوبة تناسب دخلك.</p><a class="sv-go" href="#check" data-service="bank_default">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 5.8-1"/></svg></div><h3>رفع إيقاف الخدمات</h3><p>حل إيقاف الخدمات ومعالجة إيقاف الخدمات بسبب مديونية أو إيقاف خدمات تنفيذ، حتى يُرفع الإيقاف.</p><a class="sv-go" href="#check" data-service="suspended_services">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16 M4 12h10 M4 17h6 M17 14l3 3-3 3"/></svg></div><h3>تسوية وتوحيد الالتزامات</h3><p>نفاوض على جدولة المديونية أو توحيد الالتزامات في التزام واحد متى كان ذلك ممكناً.</p><a class="sv-go" href="#check" data-service="settlement">ابدأ بهذه الخدمة <span aria-hidden="true">←</span></a></article>
-      </div>
-    </div>
-    <div class="sv-group"><h3><span class="sv-tag alt">استخراج</span>تمويل جديد بعد السداد</h3>
-      <div class="sv-grid three">
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></div><h3>استخراج تمويل جديد بعد السداد</h3><p>تمويل بعد سداد المتعثرات: بعد تحديث سجلك نرتّب لك أنسب تمويل جديد حسب جهة عملك ودخلك.</p><a class="sv-go" href="#check" data-service="financing">اطّلع على حلول التمويل <span aria-hidden="true">←</span></a></article>
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></div><h3>تمويل الموظفين والعسكريين والمتقاعدين</h3><p>حلول للقطاع الحكومي والعسكري وشبه الحكومي والخاص والمتقاعدين.</p><a class="sv-go" href="#check" data-service="financing">اطّلع على حلول التمويل <span aria-hidden="true">←</span></a></article>
-        <article class="sv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10 M12 20V4 M19 20v-7 M3 20h18"/></svg></div><h3>استشارة وخطة مالية مجانية</h3><p>غير متأكد من وضعك؟ نراجع التزاماتك ونرسم لك خطة واضحة قبل أي خطوة.</p><a class="sv-go" href="#check" data-service="consulting">احجز استشارتك المجانية <span aria-hidden="true">←</span></a></article>
-      </div>
-    </div>
-  </div>
-</section>
+</div>
 
-<!-- ============ شريط الأرقام: أرقام الشركة المعلنة في موقعها، تأكد منها قبل النشر ============ -->
-<style>
-.stats{background:#fff;border-bottom:1px solid var(--line)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.stat{padding:24px 12px;text-align:center;border-inline-start:1px solid var(--line)}
-.stat:first-child{border-inline-start:0}
-.stat b{display:block;font:700 clamp(26px,3vw,34px)/1.2 "Readex Pro",sans-serif;color:var(--brand)}
-.stat span{color:var(--muted);font-size:14.5px}
-@media (max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-inline-start:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
-</style>
-<div class="stats"><div class="wrap">
-  <div class="stat"><b>+10</b><span>سنوات خبرة</span></div>
-  <div class="stat"><b>+8,500</b><span>عميل خدمناه</span></div>
-  <div class="stat"><b>+6,200</b><span>حالة تمت معالجتها</span></div>
-  <div class="stat"><b>13</b><span>منطقة نخدمها</span></div>
-</div></div>
-
-<!-- ============ الفئات ============ -->
-<style>
-.segs{padding:clamp(48px,6vw,80px) 0}
-.seg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.seg{padding:20px 22px;border-radius:18px;background:#fff;border:1px solid var(--line)}
-.seg h3{margin:0 0 6px;font-size:18px}
-.seg p{margin:0;color:var(--muted);font-size:15px}
-@media (max-width:980px){.seg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.seg-grid{grid-template-columns:1fr}}
-</style>
-<section class="segs" id="sectors">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">لكل الفئات والقطاعات</span><h2>سداد واستخراج: حلول حسب جهة عملك</h2><p>سداد تمويل الأفراد وتسديد القروض المتعثرة، ثم استخراج تمويل جديد بما يناسب قطاعك ودخلك.</p></div>
-    <div class="seg-grid">
-      <article class="seg"><h3>سداد متعثرات القطاع الحكومي</h3><p>سداد القروض والمديونيات المتأخرة لموظفي القطاع الحكومي وشبه الحكومي، ثم استخراج تمويل جديد.</p></article>
-      <article class="seg"><h3>سداد متعثرات العسكريين</h3><p>حلول لمنسوبي القطاع العسكري: تسوية الالتزامات المتأخرة ورفع إيقاف الخدمات وتمويل العسكريين.</p></article>
-      <article class="seg"><h3>سداد متعثرات القطاع الخاص</h3><p>دراسة التزامات موظفي القطاع الخاص لدى البنوك وشركات التمويل، وترتيب السداد بخطة تناسب الراتب.</p></article>
-      <article class="seg"><h3>تمويل المتقاعدين</h3><p>سداد التزامات المتقاعدين المتأخرة، ثم البحث عن تمويل يتوافق مع الراتب التقاعدي.</p></article>
-      <article class="seg"><h3>تسديد القروض لجميع البنوك</h3><p>نتابع الالتزامات المتأخرة لدى البنوك وشركات التمويل في المملكة، مثل مصرف الراجحي والبنك الأهلي وبنك الرياض.</p></article>
-      <article class="seg"><h3>تمويل بمضاعفات الراتب</h3><p>نوضح لك إمكانية الحصول على تمويل حتى 24 أو 36 راتباً بعد السداد، حسب شروط كل جهة تمويل.</p></article>
-    </div>
-  </div>
-</section>
-<!-- ============ قصة التقرير الائتماني ============ -->
-<style>
-.story{padding:clamp(56px,7vw,96px) 0}
-.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.kicker{color:var(--brand-2);font-weight:600;font-size:15px}
-.story h2,.sec-h h2{font-size:clamp(26px,3.2vw,38px);line-height:1.3;margin:8px 0 14px}
-.story p{color:var(--muted);margin:0 0 18px}
-.ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.ticks li{display:flex;gap:12px;align-items:flex-start}
-.ticks li b{flex:none;width:28px;height:28px;border-radius:8px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font:600 14px/1 "Readex Pro"}
-.report{background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(11,46,43,.12),0 0 0 1px var(--line);padding:24px;position:relative}
-.rp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-.rp-top strong{font:600 16px/1.3 "Readex Pro"}
-.rp-top small{color:var(--muted);font-size:13px}
-.badge{font:600 13px/1 "Readex Pro";padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .6s,color .6s}
-.badge.bad{background:#fbe9e7;color:var(--red)}.badge.good{background:#e4f5ec;color:var(--green)}
-.gauge{display:block;width:100%;max-width:300px;height:auto;margin:0 auto 6px}
-.g-val{text-align:center;font:700 34px/1 "Readex Pro";margin-bottom:4px;transition:color .6s}
-.g-cap{text-align:center;color:var(--muted);font-size:13.5px;margin-bottom:18px}
-.rows{display:grid;gap:8px}
-.rw{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 14px;border-radius:10px;background:#f6f8f7;font-size:14.5px}
-.rw em{font-style:normal;font-weight:600;font-size:13px;padding:4px 10px;border-radius:99px;white-space:nowrap;transition:all .5s}
-.rw em.bad{background:#fbe9e7;color:var(--red)}.rw em.good{background:#e4f5ec;color:var(--green)}
-.rp-note{font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0}
-.replay{display:block;margin:12px auto 0;background:var(--brand-soft);border:0;border-radius:99px;color:var(--brand);cursor:pointer;font:500 13px "IBM Plex Sans Arabic";padding:8px 16px;min-height:36px}
-@media (max-width:900px){.story .wrap{grid-template-columns:1fr}}
-@media (max-width:600px){.report{padding:18px}.g-val{font-size:28px}}
-</style>
-<section class="story" aria-labelledby="storyH">
-  <div class="wrap">
-    <div>
-      <span class="kicker">ماذا نفعل بالضبط؟</span>
-      <h2 id="storyH">كل التزام متأخر نغلقه يقرّبك من سجل ائتماني منتظم</h2>
-      <p>التعثر المسجل في سمة قد يوقف خدماتك ويمنعك من أي تمويل جديد. دورنا أن نحوّل كل بند متأخر إلى بند مُسوّى، مع الجهة الدائنة نفسها، ثم نتابع تحديث بياناتك.</p>
-      <ul class="ticks">
-        <li><b>1</b><span>نحصر التزاماتك المتأخرة وندرس كل بند على حدة</span></li>
-        <li><b>2</b><span>نفاوض الجهة الدائنة على تسوية أو جدولة مكتوبة</span></li>
-        <li><b>3</b><span>نتابع حتى تحدّث الجهة حالة الالتزام في سجلك</span></li>
+<main>
+  <section id="services">
+    <div class="wrap">
+      <h2>خدماتنا: سداد واستخراج</h2>
+      <ul class="svc">
+        <li><h3>سداد متعثرات سمة</h3><p>تسديد متعثرات سمة ورفع التعثرات من سمة حتى تحديث سجل سمة.</p></li>
+        <li><h3>سداد القروض والمديونيات</h3><p>سداد قروض البنوك وشركات التمويل، وسداد المديونيات وتسوية المديونيات المتأخرة.</p></li>
+        <li><h3>رفع إيقاف الخدمات</h3><p>حل إيقاف الخدمات ومعالجة إيقاف خدمات تنفيذ أو الإيقاف بسبب مديونية.</p></li>
+        <li><h3>تسوية وتوحيد الالتزامات</h3><p>جدولة المديونية أو توحيد الالتزامات في التزام واحد متى أمكن.</p></li>
+        <li><h3>استخراج تمويل جديد</h3><p>تمويل بعد سداد المتعثرات، حسب شروط جهة التمويل.</p></li>
+        <li><h3>تمويل الموظفين والعسكريين والمتقاعدين</h3><p>حلول للقطاع الحكومي والعسكري والخاص والمتقاعدين.</p></li>
       </ul>
     </div>
-    <div class="report" id="report" aria-label="مثال توضيحي لتقرير ائتماني قبل وبعد التسوية">
-            <div class="rp-top"><div><strong>التقرير الائتماني</strong><br><small>مثال توضيحي</small></div><span class="badge bad" id="badge">متعثر</span></div>
-      <svg class="gauge" viewBox="0 0 240 140" aria-hidden="true">
-        <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#c8463a"/><stop offset=".5" stop-color="#d6a03c"/><stop offset="1" stop-color="#1f9a63"/></linearGradient></defs>
-        <path d="M20 120a100 100 0 0 1 200 0" fill="none" stroke="#edf1ef" stroke-width="18" stroke-linecap="round"/>
-        <path id="arc" d="M20 120a100 100 0 0 1 200 0" fill="none" stroke="url(#gg)" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="78" style="transition:stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)"/>
-        <g id="needle" style="transform-origin:120px 120px;transform:rotate(-50deg);transition:transform 2.2s cubic-bezier(.4,0,.2,1)"><path d="M120 120L120 40" stroke="#0c1b1a" stroke-width="4" stroke-linecap="round"/></g>
-        <circle cx="120" cy="120" r="9" fill="#0c1b1a"/><circle cx="120" cy="120" r="3.5" fill="#fff"/>
-      </svg>
-      <div class="g-val" id="gval" style="color:var(--red)">ضعيف</div>
-      <div class="g-cap">حالة السجل الائتماني</div>
-      <div class="rows">
-        <div class="rw"><span>بطاقة ائتمانية — بنك</span><em class="bad" data-flip>متأخر</em></div>
-        <div class="rw"><span>تمويل شخصي — شركة تمويل</span><em class="bad" data-flip>متأخر</em></div>
-        <div class="rw"><span>فاتورة اتصالات</span><em class="bad" data-flip>متأخر</em></div>
-      </div>
-      <p class="rp-note">مثال توضيحي فقط، والنتيجة الفعلية تختلف حسب كل حالة وقرار الجهة الدائنة.</p>
-      <button class="replay" id="replay" type="button">↻ شاهد التحوّل مرة أخرى</button>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>كيف نعمل؟</h2>
+      <ol class="steps">
+        <li>ندرس حالتك والتزاماتك مجاناً وبسرية.</li>
+        <li>نسدّد أو نسوّي المتعثرات مع الجهة الدائنة حتى يتحدّث سجلك.</li>
+        <li>نساعدك في التقديم على تمويل جديد يناسب دخلك.</li>
+      </ol>
     </div>
-  </div>
-</section>
+  </section>
 
-
-
-<!-- ============ كيف نعمل ============ -->
-<style>
-.how{padding:clamp(56px,7vw,96px) 0}
-.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative;counter-reset:s}
-.timeline::before{content:"";position:absolute;top:22px;right:6%;left:6%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 14px)}
-.tl{position:relative;text-align:center;padding:0 6px}
-.tl::before{counter-increment:s;content:counter(s);position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;margin:0 auto 14px;border-radius:50%;background:var(--brand);color:#fff;font:600 18px/1 "Readex Pro";box-shadow:0 0 0 6px var(--bg)}
-.tl h3{margin:0 0 6px;font-size:18px}
-.tl p{margin:0;color:var(--muted);font-size:15px}
-@media (max-width:860px){.timeline{grid-template-columns:1fr;gap:22px}.timeline::before{top:0;bottom:0;right:22px;left:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 14px)}.tl{display:grid;grid-template-columns:46px 1fr;gap:4px 16px;text-align:start;padding:0}.tl::before{grid-row:span 2;margin:0}.tl h3{margin-top:8px}}
-</style>
-<section class="how" id="how">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">كيف نعمل</span><h2>أربع خطوات من أول تواصل حتى إغلاق الملف</h2></div>
-    <div class="timeline">
-      <div class="tl"><h3>قيّم حالتك</h3><p>أجب عن 3 أسئلة سريعة أو راسلنا على واتساب.</p></div>
-      <div class="tl"><h3>استشارة مجانية</h3><p>مستشار يراجع التزاماتك ووضعك المالي معك.</p></div>
-      <div class="tl"><h3>خطة واضحة</h3><p>الخيارات والتكلفة والمدة المتوقعة مكتوبة قبل أي التزام.</p></div>
-      <div class="tl"><h3>تنفيذ ومتابعة</h3><p>نتابع مع الجهات المعنية ونطلعك على كل تحديث.</p></div>
+  <section id="faq">
+    <div class="wrap">
+      <h2>أسئلة شائعة</h2>
+      <details><summary>هل الاستشارة مجانية؟</summary><p>نعم، دراسة الحالة الأولى مجانية وسرية، والرسوم تُوضَّح لك كتابياً قبل البدء.</p></details>
+      <details><summary>هل يمكنني الحصول على تمويل جديد وعليّ متعثرات؟</summary><p>نبدأ بسداد المتعثرات وتحديث سجلك في سمة، ثم نساعدك في التقديم على تمويل جديد. الموافقة النهائية لجهة التمويل.</p></details>
+      <details><summary>هل تقدمون قروضاً مباشرة؟</summary><p>لا، نحن جهة استشارية تساعدك في السداد والتسوية والتقديم على التمويل، ولسنا جهة إقراض.</p></details>
+      <details><summary>هل تخدمون كل مدن المملكة؟</summary><p>نعم، نتابع حالتك عن بُعد عبر الهاتف وواتساب في جميع المناطق.</p></details>
+      <p class="disc">اسكور السداد جهة استشارية وليست جهة إقراض. لا نضمن نتيجة معينة، والموافقة على أي تمويل وشروطه تعود لجهة التمويل.</p>
     </div>
-  </div>
-</section>
-
-<!-- ============ الأسئلة الشائعة ============ -->
-<style>
-.faq{padding:0 0 clamp(56px,7vw,96px)}
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;font:600 17px/1.5 "Readex Pro";padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:12px;height:12px;margin-top:8px;border-left:2px solid var(--brand);border-bottom:2px solid var(--brand);transform:rotate(-45deg);transition:transform .2s}
-details[open] summary::after{transform:rotate(135deg)}
-details p{margin:0 0 18px;color:var(--muted)}
-@media (max-width:860px){.faq .wrap{grid-template-columns:1fr}}
-</style>
-<!-- ============ المناطق ============ -->
-<style>
-.regions{padding:clamp(48px,6vw,80px) 0}
-.city-list{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.reg-note{margin:18px 0 0;color:var(--muted)}
-.city-list li{padding:8px 16px;border-radius:99px;background:#fff;border:1px solid var(--line);font-weight:600;color:var(--brand)}
-</style>
-<section class="regions" id="regions">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">المناطق التي نخدمها</span><h2>سداد متعثرات سمة ورفع إيقاف الخدمات في جميع مناطق المملكة</h2><p>نتابع حالتك عن بُعد عبر الهاتف وواتساب أينما كنت، من دراسة الالتزامات حتى استخراج تمويلك الجديد.</p></div>
-    <ul class="city-list"><li>الرياض</li><li>جدة</li><li>مكة المكرمة</li><li>المدينة المنورة</li><li>الدمام والخبر</li><li>الطائف</li><li>القصيم</li><li>أبها وخميس مشيط</li><li>تبوك</li><li>حائل</li><li>جازان</li><li>نجران</li></ul>
-    <p class="reg-note">نقدم سداد متعثرات سمة في الرياض وجدة ومكة والدمام والمدينة المنورة، ورفع إيقاف الخدمات في أبها وخميس مشيط والقصيم، وتسديد قروض البنوك وشركات التمويل في جميع مدن المملكة.</p>
-  </div>
-</section>
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div class="sec-h"><span class="kicker">الأسئلة الشائعة</span><h2>قبل أن تبدأ</h2><p>لم تجد إجابتك؟ راسلنا على واتساب وسيرد عليك مستشار.</p></div>
-    <div>
-      <details open><summary>هل الاستشارة الأولى مجانية؟</summary><p>نعم، الاستشارة الأولى مجانية وبدون أي التزام. نراجع وضعك ونشرح لك الخيارات المتاحة قبل أي خطوة.</p></details>
-      <details><summary>كم تستغرق إزالة التعثر من سمة؟</summary><p>المدة تختلف حسب نوع الالتزام والجهة الدائنة. بعد تسوية الالتزام تقوم الجهة بتحديث بياناتك لدى سمة وفق إجراءاتها المعتمدة.</p></details>
-      <details><summary>هل تقدمون خدمة سداد قروض وتسديد القروض البنكية المتعثرة؟</summary><p>نعم، نراجع القروض والمديونيات المتأخرة لدى البنوك وشركات التمويل، ونتابع سدادها أو تسويتها مع الجهة الدائنة بخطة مكتوبة تناسب دخلك، بعد دراسة حالتك وقبل أي التزام منك.</p></details>
-      <details><summary>هل يمكنني استخراج تمويل جديد بعد سداد المتعثرات؟</summary><p>بعد سداد المتعثرات وتحديث بياناتك في سمة نساعدك في معرفة جهات التمويل المناسبة لجهة عملك ودخلك. الموافقة النهائية تعود لجهة التمويل وفق شروطها.</p></details>
-      <details><summary>كيف يتم رفع إيقاف الخدمات؟</summary><p>نحدد سبب الإيقاف (تنفيذ أو مديونية أو التزام متأخر)، ثم نتابع سداد أو تسوية الالتزام مع الجهة المعنية حتى يُرفع الإيقاف وفق إجراءاتها.</p></details>
-      <details><summary>هل يوجد تمويل بدون سمة؟</summary><p>أغلب جهات التمويل تراجع سجلك في سمة قبل الموافقة، لذلك الطريق الأوضح هو سداد المتعثرات أولاً وتحديث سجلك، ثم التقديم على تمويل جديد. نراجع حالتك ونوضح لك الخيارات المتاحة فعلاً.</p></details>
-      <details><summary>هل تسددون التزامات الراجحي والأهلي وبنك الرياض؟</summary><p>نعم، نتابع الالتزامات المتأخرة لدى جميع البنوك وشركات التمويل في المملكة، ومنها مصرف الراجحي والبنك الأهلي وبنك الرياض، بعد دراسة حالتك.</p></details>
-      <details><summary>هل بياناتي سرية؟</summary><p>نعم، نتعامل مع بياناتك بسرية تامة ولا نشاركها إلا مع الجهات اللازمة لمتابعة طلبك وبموافقتك.</p></details>
-      <details><summary>هل تخدمون جميع مناطق المملكة؟</summary><p>نعم، نخدم العملاء في جميع مناطق المملكة، والتواصل يتم عبر الهاتف وواتساب.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CTA ============ -->
-<style>
-.cta{background:var(--brand);color:#fff;padding:clamp(44px,6vw,72px) 0;position:relative;overflow:hidden}
-.cta::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;left:-160px;top:-260px;background:radial-gradient(circle,rgba(214,160,60,.25),transparent 65%)}
-.cta .wrap{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.cta h2{margin:0 0 6px;font-size:clamp(24px,3vw,34px)}
-.cta p{margin:0;color:rgba(255,255,255,.82)}
-.cta .btns{display:flex;gap:12px;flex-wrap:wrap}
-</style>
-<section class="cta">
-  <div class="wrap">
-    <div><h2>ابدأ الخطوة الأولى اليوم</h2><p>استشارة مجانية وسرية، بدون أي التزام.</p></div>
-    <div class="btns"><a class="btn btn-gold" href="#check">قيّم حالتك مجاناً</a><a class="btn btn-wa js-wa" href="https://wa.me/966567076890" target="_blank" rel="noopener">واتساب</a></div>
-  </div>
-</section>
+  </section>
 </main>
 
-<!-- ============ FOOTER + شريط الموبايل ============ -->
-<style>
-footer{background:#081f1d;color:rgba(255,255,255,.7);padding:36px 0 40px;font-size:14px}
-footer .wrap{display:grid;gap:10px}
-footer strong{color:#fff;font:600 18px "Readex Pro";display:block}
-.flogo{display:flex;align-items:center;gap:12px;margin-bottom:6px}.flogo svg{width:44px;height:44px}.flogo small{font:600 10px "Readex Pro";letter-spacing:.18em;color:var(--gold)}
-footer a{color:#fff}
-.disc{font-size:13px;max-width:820px;color:rgba(255,255,255,.55)}
-.fab{position:fixed;bottom:24px;left:24px;z-index:55;display:flex;flex-direction:column;gap:12px}
-.fab-btn{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.18);transition:transform .2s}
-.fab-btn:hover{transform:translateY(-3px)}
-.fab-btn svg{width:28px;height:28px}
-.fab-wa{background:#25d366}
-.fab-call{background:var(--green,#0b6b4f)}
-@media (max-width:640px){.fab{display:none}}
-.h1-sub{display:block;font-size:.62em;margin-top:.35em;opacity:.92}
-.mbar{position:fixed;bottom:0;left:0;right:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.08)}
-.mbar .btn{flex:1;padding:10px;font-size:15px}
-@media (max-width:640px){.mbar{display:flex}footer{padding-bottom:110px}}
-</style>
 <footer>
-  <div class="wrap">
-    <div class="flogo"><svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c8463a"/><stop offset=".45" stop-color="#d6a03c"/><stop offset="1" stop-color="#4ad295"/></linearGradient></defs><rect width="44" height="44" rx="12" fill="#0b2e2b"/><rect x="1" y="1" width="42" height="42" rx="11" fill="none" stroke="#ffffff" stroke-opacity=".08"/><path d="M10.5 29.5a11.5 11.5 0 0 1 23 0" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3.6" stroke-linecap="round"/><path d="M10.5 29.5a11.5 11.5 0 0 1 21.2-6.2" fill="none" stroke="url(#lg2)" stroke-width="3.6" stroke-linecap="round"/><path d="M17.5 28.2l3.6 3.4 7.4-8.4" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>اسكور السداد</strong><small>SCORE ALSADAD</small></div></div>
-    <div><a class="js-phone" href="tel:+966507640903">اتصل بنا</a> · البريد: <a href="mailto:info@score-alsdad.com">info@score-alsdad.com</a> · يومياً 9 ص – 11 م</div>
-    <p class="disc">نقدم خدمات استشارية ومتابعة لتسوية الالتزامات المالية. النتائج والمدة تختلف حسب كل حالة وقرار الجهة الدائنة، ولا نضمن نتيجة محددة قبل دراسة الحالة.</p>
-    <div>© <span id="yr"></span> اسكور السداد. جميع الحقوق محفوظة.</div>
-  </div>
+  <div class="wrap">© 2026 اسكور السداد — جهة استشارية وليست جهة إقراض</div>
 </footer>
-<div class="fab" aria-label="تواصل سريع">
-  <a class="fab-btn fab-wa js-wa" href="https://wa.me/966567076890" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg></a>
-  <a class="fab-btn fab-call js-phone" href="tel:+966507640903" aria-label="اتصل بنا"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+
+<div class="fab">
+  <a class="js-wa" style="background:var(--wa)" href="https://wa.me/966567076890" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg></a>
+  <a class="js-phone" style="background:var(--g2)" href="tel:+966507640903" aria-label="اتصل بنا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
 </div>
 <div class="mbar">
-  <a class="btn btn-line js-phone" href="tel:+966507640903">اتصال</a>
-  <a class="btn btn-wa js-wa" href="https://wa.me/966567076890" target="_blank" rel="noopener">واتساب</a>
-  <a class="btn btn-gold" href="#check">قيّم حالتك</a>
+  <a class="btn b-call js-phone" href="tel:+966507640903">اتصال</a>
+  <a class="btn b-wa js-wa" href="https://wa.me/966567076890" target="_blank" rel="noopener">واتساب</a>
+  <a class="btn b-gold" href="#check">قيّم حالتك</a>
 </div>
 
 <script>
-'use strict';
-(() => {
-  /* =====================================================================
-     1) CONFIG: كل الإعدادات في مكان واحد. لو حاجة اتغيرت، تتغير هنا بس
-     ===================================================================== */
-  const CONFIG = Object.freeze({
-    whatsappNumber: '966567076890',   // رقم الواتساب
-    phoneNumber: '+966507640903',     // رقم الاتصال (مش ظاهر في الصفحة، بيتغير من هنا بس)
-    ads: Object.freeze({
-      id: 'AW-18636225713',
-      leadLabel: 'R6mMCM2nkc0dELH5uLZF',          // إحالة: Lead - فورم قيّم حالتك (الموقع)
-      currency: 'SAR'
-    }),
-    // قيمة كل عميل حسب القطاع (بتتبعت لجوجل عشان يتعلم مين الأهم)
-    sectorValue: Object.freeze({ government: 150, military: 150, semi_government: 120, retired: 100, private: 80, other: 50 }),
-    defaultValue: 50,
-    attributionKeys: Object.freeze(['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid']),
-    limits: Object.freeze({ name: 60, city: 40, param: 100 })
-  });
+(function(){'use strict';
+const CONFIG=Object.freeze({
+  whatsappNumber:'966567076890',   // رقم الواتساب
+  phoneNumber:'+966507640903',     // رقم الاتصال (مش ظاهر في الصفحة)
+  ads:{id:'AW-18636225713',leadLabel:'R6mMCM2nkc0dELH5uLZF',currency:'SAR'},
+  sectorValue:{government:150,military:150,semi_government:120,retired:100,private:80,other:50},
+  defaultValue:50,
+  keys:['utm_source','utm_medium','utm_campaign','utm_term','gclid']
+});
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+const clean=(v,n)=>String(v||'').replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g,'').trim().slice(0,n);
+const safe=(k,v)=>{v=clean(v,100);return (k==='gclid'?/^[A-Za-z0-9_-]+$/:/^[\p{L}\p{N} _.\-]+$/u).test(v)?v:''};
+const store={get:k=>{try{return sessionStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{sessionStorage.setItem(k,v)}catch(e){}}};
+const normMobile=v=>{v=String(v||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/\D/g,'');if(v.startsWith('00966'))v='0'+v.slice(5);else if(v.startsWith('966'))v='0'+v.slice(3);else if(v.startsWith('5'))v='0'+v;return v};
+const track=(e,p)=>{window.dataLayer=window.dataLayer||[];dataLayer.push(Object.assign({event:e},p||{}))};
 
-  /* =====================================================================
-     2) HELPERS: تنضيف وتأمين أي نص جاي من المستخدم أو من اللينك
-     ===================================================================== */
-  const $ = (sel, root = document) => root.querySelector(sel);
-  const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+// الأرقام من CONFIG
+$$('.js-phone').forEach(a=>{a.href='tel:'+CONFIG.phoneNumber;a.addEventListener('click',()=>track('phone_click'))});
+$$('.js-wa').forEach(a=>{a.href=a.href.replace(/wa\.me\/\d+/,'wa.me/'+CONFIG.whatsappNumber);a.addEventListener('click',()=>track('whatsapp_click'))});
 
-  // يشيل الرموز الخفية وأوامر الاتجاه (اللي بتستخدم في التلاعب بالنص) ويقصّ الطول
-  const clean = (value, max) => String(value ?? '')
-    .normalize('NFKC')
-    .replace(/[\u0000-\u001F\u007F-\u009F​-‏‪-‮⁦-⁩﻿]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, max);
+// UTM + gclid
+const qs=new URLSearchParams(location.search),form=$('#lead');
+CONFIG.keys.forEach(k=>{const v=safe(k,qs.get(k)||store.get(k));if(v){store.set(k,v);form.elements[k].value=v}});
 
-  // قيم UTM / gclid: بنسمح بحروف وأرقام ورموز بسيطة بس، أي حاجة تانية بتترفض
-  const safeParam = (value, key) => {
-    const v = clean(value, CONFIG.limits.param);
-    const pattern = key === 'gclid' ? /^[A-Za-z0-9_-]+$/ : /^[\p{L}\p{N} _.\-]+$/u;
-    return pattern.test(v) ? v : '';
-  };
-
-  // يحوّل الأرقام العربية لإنجليزي ويوحّد شكل الجوال السعودي لـ 05xxxxxxxx
-  const normalizeMobile = (raw) => {
-    const digits = String(raw ?? '')
-      .replace(/[٠-٩]/g, d => d.charCodeAt(0) - 0x0660)
-      .replace(/[۰-۹]/g, d => d.charCodeAt(0) - 0x06F0)
-      .replace(/\D/g, '');
-    return digits.replace(/^(00966|966)/, '0');
-  };
-  const isSaudiMobile = (m) => /^05\d{8}$/.test(m);
-
-  const storage = {
-    get(k) { try { return sessionStorage.getItem(k) || ''; } catch { return ''; } },
-    set(k, v) { try { sessionStorage.setItem(k, v); } catch { /* private mode */ } }
-  };
-
-  /* =====================================================================
-     3) ATTRIBUTION: نقرا UTM و gclid من اللينك ونحفظهم طول الزيارة
-     ===================================================================== */
-  const attribution = (() => {
-    const params = new URLSearchParams(location.search);
-    const data = {};
-    for (const key of CONFIG.attributionKeys) {
-      const fromUrl = safeParam(params.get(key), key);
-      if (fromUrl) storage.set(key, fromUrl);
-      data[key] = fromUrl || safeParam(storage.get(key), key);
-      const hidden = document.getElementById(key);
-      if (hidden) hidden.value = data[key];
-    }
-    return Object.freeze(data);
-  })();
-
-  /* =====================================================================
-     4) TRACKING: كل الأحداث بتعدي من هنا. ممنوع نبعت اسم أو رقم جوال
-     ===================================================================== */
-  const track = (event, extra = {}) => {
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event, ...attribution, ...extra });
-  };
-
-  const sendLeadConversion = (value) => {
-    if (typeof window.gtag !== 'function') return;
-    window.gtag('event', 'conversion', {
-      send_to: `${CONFIG.ads.id}/${CONFIG.ads.leadLabel}`,
-      value,
-      currency: CONFIG.ads.currency,
-      transport_type: 'beacon'   // يضمن وصول الإشارة حتى لو الصفحة اتقفلت وواتساب فتح
-    });
-  };
-
-  const clickArea = (el) => {
-    const area = el.closest('header, footer, .mbar, .cta, .hero');
-    return area ? (area.classList[0] || area.tagName.toLowerCase()) : 'page';
-  };
-  // الأرقام بتتاخد من CONFIG، فلو الرقم اتغير يتغير في سطر واحد بس
-  $$('.js-phone').forEach(a => { a.href = 'tel:' + CONFIG.phoneNumber; });
-  $$('.js-wa').forEach(a => { a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + CONFIG.whatsappNumber); });
-  // زرار الخدمة: ينزل للفورم ويختار الخدمة على طول
-  $$('.sv-go').forEach(a => a.addEventListener('click', () => {
-    const v = a.dataset.service;
-    track('service_card_click', { service: v });
-    const r = document.querySelector(`input[name="service"][value="${CSS.escape(v)}"]`);
-    if (r && !r.checked) setTimeout(() => r.click(), 350);
-  }));
-  $$('.js-wa').forEach(a => a.addEventListener('click', () => track('whatsapp_click', { click_location: clickArea(a) })));
-  $$('.js-phone').forEach(a => a.addEventListener('click', () => track('phone_click', { click_location: clickArea(a) })));
-
-  /* =====================================================================
-     5) WHATSAPP: بناء رسالة الطلب (كل النصوص متنضفة ومتشفرة في اللينك)
-     ===================================================================== */
-  const buildWhatsAppLink = (lead) => {
-    const lines = [
-      'طلب تقييم جديد من الموقع',
-      `الاسم: ${lead.name}`,
-      `الجوال: ${lead.mobile}`,
-      lead.city && `المدينة: ${lead.city}`,
-      `الخدمة: ${lead.serviceLabel}`,
-      `جهة العمل: ${lead.sectorLabel}`,
-      lead.salary && `الراتب: ${lead.salary}`,
-      attribution.utm_campaign && `الحملة: ${attribution.utm_campaign}`
-    ].filter(Boolean);
-    return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
-  };
-
-  const openWhatsApp = (link) => {
-    const win = window.open(link, '_blank', 'noopener');
-    if (!win) setTimeout(() => { location.href = link; }, 150);   // لو المتصفح منع النافذة
-  };
-
-  /* =====================================================================
-     6) WIZARD: فورم الـ 3 خطوات
-     ===================================================================== */
-  const form = $('#leadForm');
-  if (form) {
-    const steps = $$('.step', form);
-    const bar = $('#wzBar');
-    const counter = $('#wzCount');
-    const submitBtn = $('#submitBtn');
-    const TOTAL = steps.length;
-    let current = 1;
-    let started = false;
-    let submitted = false;
-
-    const setError = (key, show) => {
-      const el = form.querySelector(`[data-err="${key}"]`);
-      if (el) el.classList.toggle('on', show);
-      return show;
-    };
-    const checked = (name) => form.querySelector(`input[name="${name}"]:checked`);
-    // نقبل بس القيم المعروفة (لو حد عدّل الـ HTML من المتصفح، القيمة المزيفة بتترفض)
-    const allowed = (input, list) => (input && list.includes(input.value) ? input : null);
-    const SERVICES = $$('input[name="service"]', form).map(i => i.value);
-    const SECTORS = Object.keys(CONFIG.sectorValue);
-
-    const showStep = (n) => {
-      current = Math.min(Math.max(n, 1), TOTAL);
-      steps.forEach(s => s.classList.toggle('on', Number(s.dataset.step) === current));
-      bar.style.width = `${(current / TOTAL) * 100}%`;
-      counter.textContent = `الخطوة ${current} من ${TOTAL}`;
-      track('form_step_view', { form_step: current });
-      if (current === TOTAL) form.elements.name.focus({ preventScroll: true });
-    };
-
-    const stepIsValid = (n) => {
-      if (n === 1) return !setError('service', !allowed(checked('service'), SERVICES));
-      if (n === 2) return !setError('sector', !allowed(checked('sector'), SECTORS));
-      return true;
-    };
-
-    const goNext = () => {
-      if (current < TOTAL && stepIsValid(current)) {
-        track('form_step_complete', { form_step: current });
-        showStep(current + 1);
-      }
-    };
-
-    form.addEventListener('change', (e) => {
-      if (!started) { started = true; track('form_start'); }
-      if (e.target.type === 'radio') {
-        setError(e.target.name, false);
-        setTimeout(goNext, 260);   // انتقال تلقائي بعد اختيار المربع
-      }
-    });
-    $$('.js-next', form).forEach(b => b.addEventListener('click', goNext));
-    $$('.js-back', form).forEach(b => b.addEventListener('click', () => showStep(current - 1)));
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      if (submitted) return;                        // منع الإرسال المكرر
-
-      // بوت ملأ الخانة المخفية؟ نتجاهل الطلب بهدوء
-      if (form.elements.website && form.elements.website.value) return;
-
-      const service = allowed(checked('service'), SERVICES);
-      const sector = allowed(checked('sector'), SECTORS);
-      const lead = {
-        name: clean(form.elements.name.value, CONFIG.limits.name),
-        mobile: normalizeMobile(form.elements.mobile.value),
-        city: clean(form.elements.city.value, CONFIG.limits.city),
-        salary: clean(form.elements.salary.value, 40),
-        serviceLabel: service ? clean(service.dataset.t, 60) : '',
-        sectorLabel: sector ? clean(sector.dataset.t, 30) : ''
-      };
-
-      let invalid = false;
-      if (!service) { invalid = true; showStep(1); setError('service', true); }
-      else if (!sector) { invalid = true; showStep(2); setError('sector', true); }
-      invalid = setError('name', lead.name.length < 3) || invalid;
-      invalid = setError('mobile', !isSaudiMobile(lead.mobile)) || invalid;
-      invalid = setError('consent', !$('#consent').checked) || invalid;
-      if (invalid) { track('form_error', { form_step: current }); return; }
-
-      submitted = true;
-      if (submitBtn) submitBtn.disabled = true;
-
-      const value = CONFIG.sectorValue[sector.value] ?? CONFIG.defaultValue;
-      const link = buildWhatsAppLink(lead);
-
-      // الأحداث: من غير أي بيانات شخصية
-      track('lead_whatsapp_opened', { service: service.value, sector: sector.value, value });
-      sendLeadConversion(value);
-
-      // شاشة "تم" + زرار احتياطي
-      const fallback = $('#sendWa');
-      fallback.href = link;
-      fallback.addEventListener('click', () => track('lead_whatsapp_retry'), { once: true });
-      form.hidden = true;
-      $('#done').style.display = 'block';
-
-      openWhatsApp(link);
-    });
-  }
-
-  /* =====================================================================
-     7) CREDIT REPORT ANIMATION
-     ===================================================================== */
-  const report = $('#report');
-  if (report) {
-    const arc = $('#arc'), needle = $('#needle'), badge = $('#badge'), gval = $('#gval');
-    const flips = $$('[data-flip]', report);
-    const timers = [];
-    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
-
-    const reset = () => {
-      timers.splice(0).forEach(clearTimeout);
-      arc.style.strokeDashoffset = 78;
-      needle.style.transform = 'rotate(-50deg)';
-      badge.className = 'badge bad'; badge.textContent = 'متعثر';
-      gval.textContent = 'ضعيف'; gval.style.color = 'var(--red)';
-      flips.forEach(f => { f.className = 'bad'; f.textContent = 'متأخر'; });
-    };
-    const play = () => {
-      reset();
-      flips.forEach((f, i) => later(() => { f.className = 'good'; f.textContent = 'مُسوّى'; }, 500 + i * 650));
-      later(() => { arc.style.strokeDashoffset = 12; needle.style.transform = 'rotate(62deg)'; }, 700);
-      later(() => {
-        gval.textContent = 'ممتاز'; gval.style.color = 'var(--green)';
-        badge.className = 'badge good'; badge.textContent = 'ممتاز';
-      }, 2600);
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      if (entries.some(en => en.isIntersecting)) { play(); observer.disconnect(); }
-    }, { threshold: 0.45 });
-    observer.observe(report);
-    $('#replay')?.addEventListener('click', play);
-  }
-
-  const year = $('#yr');
-  if (year) year.textContent = String(new Date().getFullYear());
+const labels=s=>{const o=form.elements[s].selectedOptions[0];return o?o.textContent:''};
+let sent=false;
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(sent)return;
+  const err=$('#err');err.textContent='';
+  if(form.elements.website.value)return;
+  const name=clean(form.elements['name'].value,60),mobile=normMobile(form.elements.mobile.value);
+  const service=form.elements.service.value,sector=form.elements.sector.value;
+  if(name.length<2){err.textContent='اكتب الاسم من فضلك';return}
+  if(!/^05\d{8}$/.test(mobile)){err.textContent='رقم الجوال غير صحيح (مثال: 05xxxxxxxx)';return}
+  if(!['simah','bank_default','suspended_services','financing','consulting'].includes(service)){err.textContent='اختر الخدمة';return}
+  if(!(sector in CONFIG.sectorValue)){err.textContent='اختر جهة العمل';return}
+  sent=true;$('#submitBtn').disabled=true;
+  const camp=form.elements.utm_campaign.value;
+  const msg=['السلام عليكم، أريد تقييم حالتي:','الاسم: '+name,'الجوال: '+mobile,'الخدمة: '+labels('service'),'جهة العمل: '+labels('sector')].concat(camp?['الحملة: '+camp]:[]).join('\n');
+  const url='https://wa.me/'+CONFIG.whatsappNumber+'?text='+encodeURIComponent(msg);
+  const value=CONFIG.sectorValue[sector]??CONFIG.defaultValue;
+  track('lead_whatsapp_opened',{service:service,sector:sector});
+  if(typeof gtag==='function')gtag('event','conversion',{send_to:CONFIG.ads.id+'/'+CONFIG.ads.leadLabel,value:value,currency:CONFIG.ads.currency,transport_type:'beacon'});
+  form.style.display='none';$('#done').style.display='block';$('#sendWa').href=url;
+  const w=window.open(url,'_blank','noopener');if(!w)location.href=url;
+});
 })();
 </script>
 </body>
