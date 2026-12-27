@@ -1,6 +1,6 @@
 # Score Alsadad — Landing Page
 
-Static landing page for **اسكور السداد** (debt-settlement services in Saudi Arabia), built for Google Ads search campaigns and SEO.
+Static landing page for **سكور السداد** (debt-settlement services in Saudi Arabia), built for Google Ads search campaigns and SEO.
 
 **Live:** https://mohamedabdelaziz55.github.io/score-alsadad/
 
