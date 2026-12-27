@@ -6,7 +6,7 @@ Static landing page for **سكور السداد** (debt-settlement services in S
 
 - No framework, no build step: plain HTML + CSS + ES modules.
 - Hosted on GitHub Pages (branch `main`, root).
-- ~1 HTML file, 1 stylesheet, 5 small JS modules. No web fonts, no images except SVG.
+- 1 HTML file, 1 stylesheet, 5 small JS modules, 1 web font (IBM Plex Sans Arabic). SVG images only.
 
 ---
 
@@ -64,7 +64,7 @@ Google Ads click ──► index.html?utm_campaign=…&gclid=…
 
 ## Security
 
-- **CSP** with no `'unsafe-inline'`: scripts only from self + Google Ads/Tag hosts; styles only from self.
+- **CSP** with no `'unsafe-inline'`: scripts only from self + Google Ads/Tag hosts; styles from self + Google Fonts.
 - URL params are **allow-listed** before reuse (`safeParam`): gclid `[A-Za-z0-9_-]`, UTM letters/digits/space/`_.-`.
 - Control & bidi-override characters stripped (`clean`).
 - `referrer` = `strict-origin-when-cross-origin`, `form-action 'none'`, `object-src 'none'`.

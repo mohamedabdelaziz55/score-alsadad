@@ -19,12 +19,15 @@
   <meta property="og:description" content="سداد المتعثرات والقروض والمديونيات ثم استخراج تمويل جديد. استشارة مجانية وسرية.">
   <meta property="og:url" content="https://mohamedabdelaziz55.github.io/score-alsadad/">
 
-  <!-- Security: no inline scripts/styles, only Google Ads hosts allowed -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; style-src 'self'; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://*.doubleclick.net https://*.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <!-- Security: no inline scripts/styles; only Google Ads + Google Fonts hosts allowed -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-src https://*.doubleclick.net https://*.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <meta name="theme-color" content="#0b2e2b">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="assets/css/main.css">
 
   <!-- Google Ads tag -->
@@ -48,58 +51,108 @@
 <header class="site-header">
   <div class="wrap">
     <a href="#" class="logo" aria-label="سكور السداد">
-      <img src="assets/img/logo.svg" alt="" width="38" height="38">
+      <img src="assets/img/logo.svg" alt="" width="40" height="40">
       <span>سكور السداد<small>SCORE ALSADAD</small></span>
     </a>
-    <a class="btn btn--outline header-call" data-contact="phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
+    <nav class="nav" aria-label="روابط الصفحة">
+      <a href="#services">الخدمات</a>
+      <a href="#how">كيف نعمل</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <a class="btn btn--gold btn--sm" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>واتساب</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="wrap">
-    <h1>سداد متعثرات سمة والقروض <em>ثم استخراج تمويل جديد</em></h1>
-    <p class="hero__lead">نسدّد ونسوّي التزاماتك المتأخرة مع البنوك وشركات التمويل، ونرفع إيقاف الخدمات، وبعدها نساعدك في تمويل جديد يناسب دخلك.</p>
-    <div class="hero__ctas">
-      <a class="btn btn--whatsapp btn--lg" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>تواصل واتساب</a>
-      <a class="btn btn--outline btn--lg" data-contact="phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <span class="pill"><i></i>مستشارون متاحون يومياً 9 ص – 11 م</span>
+      <h1>سداد متعثرات سمة والقروض<br><em>ثم استخراج تمويل جديد</em></h1>
+      <p class="hero__lead">نسدّد ونسوّي التزاماتك المتأخرة مع البنوك وشركات التمويل، ونرفع إيقاف الخدمات، وبعدها نساعدك في تمويل جديد يناسب دخلك.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--whatsapp btn--lg" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>تواصل واتساب</a>
+        <a class="btn btn--outline btn--lg" data-contact="phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
+      </div>
+      <ul class="trust">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 5.8-1"/></svg>سرية تامة</li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.5L16 9.5"/></svg>استشارة مجانية</li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>جميع مناطق المملكة</li>
+      </ul>
     </div>
-    <ul class="trust">
-      <li>استشارة مجانية</li>
-      <li>سرية تامة</li>
-      <li>جميع مناطق المملكة</li>
-    </ul>
+
+    <figure class="report" aria-label="مثال توضيحي لسجل ائتماني بعد السداد">
+      <div class="report__head">
+        <div><strong>السجل الائتماني</strong><small>مثال توضيحي</small></div>
+        <span class="tag tag--ok">ممتاز</span>
+      </div>
+      <svg class="gauge" viewBox="0 0 240 140" aria-hidden="true">
+        <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#c8463a"/><stop offset=".5" stop-color="#d6a03c"/><stop offset="1" stop-color="#1f9a63"/></linearGradient></defs>
+        <path d="M20 120a100 100 0 0 1 200 0" fill="none" stroke="#edf1ef" stroke-width="18" stroke-linecap="round"/>
+        <path class="gauge__arc" d="M20 120a100 100 0 0 1 200 0" fill="none" stroke="url(#gg)" stroke-width="18" stroke-linecap="round" pathLength="100"/>
+        <g class="gauge__needle"><path d="M120 120L120 40" stroke="#0c1b1a" stroke-width="4" stroke-linecap="round"/></g>
+        <circle cx="120" cy="120" r="9" fill="#0c1b1a"/><circle cx="120" cy="120" r="3.5" fill="#fff"/>
+      </svg>
+      <div class="report__scale"><span>متعثر</span><span>ممتاز</span></div>
+      <ul class="report__rows">
+        <li><span>تمويل شخصي — بنك</span><em>مسدّد</em></li>
+        <li><span>بطاقة ائتمانية</span><em>مسدّد</em></li>
+        <li><span>إيقاف الخدمات</span><em>مرفوع</em></li>
+      </ul>
+    </figure>
   </div>
 </section>
 
 <main>
   <section class="section" id="services">
     <div class="wrap">
-      <h2>خدماتنا: سداد واستخراج</h2>
+      <header class="sec-head">
+        <span class="kicker">خدماتنا</span>
+        <h2>سداد المتعثرات… ثم استخراج تمويل جديد</h2>
+      </header>
       <ul class="services">
-        <li><h3>سداد متعثرات سمة</h3><p>تسديد متعثرات سمة ورفع التعثرات من سمة حتى تحديث سجل سمة.</p></li>
-        <li><h3>سداد القروض والمديونيات</h3><p>سداد قروض البنوك وشركات التمويل، وسداد المديونيات وتسوية المديونيات المتأخرة.</p></li>
-        <li><h3>رفع إيقاف الخدمات</h3><p>حل إيقاف الخدمات ومعالجة إيقاف خدمات تنفيذ أو الإيقاف بسبب مديونية.</p></li>
-        <li><h3>تسوية وتوحيد الالتزامات</h3><p>جدولة المديونية أو توحيد الالتزامات في التزام واحد متى أمكن.</p></li>
-        <li><h3>استخراج تمويل جديد</h3><p>تمويل بعد سداد المتعثرات، حسب شروط جهة التمويل.</p></li>
-        <li><h3>تمويل الموظفين والعسكريين</h3><p>حلول لموظفي القطاع الحكومي والعسكري والخاص.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z M14 3v5h5 M10 13h6 M10 17h4"/></svg></span><h3>سداد متعثرات سمة</h3><p>تسديد متعثرات سمة ورفع التعثرات من سمة حتى تحديث سجل سمة.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6 M5 10v8 M10 10v8 M14 10v8 M19 10v8 M3 20h18"/></svg></span><h3>سداد القروض والمديونيات</h3><p>سداد قروض البنوك وشركات التمويل، وسداد المديونيات وتسوية المديونيات المتأخرة.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z M9 11V8a3 3 0 0 1 5.8-1"/></svg></span><h3>رفع إيقاف الخدمات</h3><p>حل إيقاف الخدمات ومعالجة إيقاف خدمات تنفيذ أو الإيقاف بسبب مديونية.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16 M4 12h10 M4 17h6 M17 14l3 3-3 3"/></svg></span><h3>تسوية وتوحيد الالتزامات</h3><p>جدولة المديونية أو توحيد الالتزامات في التزام واحد متى أمكن.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10 M12 20V4 M19 20v-7 M3 20h18"/></svg></span><h3>استخراج تمويل جديد</h3><p>تمويل بعد سداد المتعثرات، حسب شروط جهة التمويل.</p></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v11H4z M9 8V5h6v3 M4 13h16"/></svg></span><h3>تمويل الموظفين والعسكريين</h3><p>حلول لموظفي القطاع الحكومي والعسكري والخاص.</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="section" id="how">
+  <section class="section section--alt" id="how">
     <div class="wrap">
-      <h2>كيف نعمل؟</h2>
+      <header class="sec-head">
+        <span class="kicker">كيف نعمل</span>
+        <h2>ثلاث خطوات واضحة</h2>
+      </header>
       <ol class="steps">
-        <li>ندرس حالتك والتزاماتك مجاناً وبسرية.</li>
-        <li>نسدّد أو نسوّي المتعثرات مع الجهة الدائنة حتى يتحدّث سجلك.</li>
-        <li>نساعدك في التقديم على تمويل جديد يناسب دخلك.</li>
+        <li><h3>دراسة حالتك</h3><p>نراجع التزاماتك مجاناً وبسرية تامة.</p></li>
+        <li><h3>السداد والتسوية</h3><p>نسدّد أو نسوّي المتعثرات مع الجهة الدائنة حتى يتحدّث سجلك.</p></li>
+        <li><h3>تمويل جديد</h3><p>نساعدك في التقديم على تمويل يناسب دخلك.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="section faq" id="faq">
+  <section class="cta-band">
     <div class="wrap">
-      <h2>أسئلة شائعة</h2>
+      <div>
+        <h2>استشارتك الأولى مجانية</h2>
+        <p>تواصل معنا الآن ونراجع حالتك بسرية تامة.</p>
+      </div>
+      <div class="cta-band__btns">
+        <a class="btn btn--whatsapp btn--lg" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>تواصل واتساب</a>
+        <a class="btn btn--outline btn--lg" data-contact="phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل بنا</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="wrap wrap--narrow">
+      <header class="sec-head">
+        <span class="kicker">الأسئلة الشائعة</span>
+        <h2>كل ما تحتاج معرفته</h2>
+      </header>
       <details><summary>هل الاستشارة مجانية؟</summary><p>نعم، دراسة الحالة الأولى مجانية وسرية، والرسوم تُوضَّح لك كتابياً قبل البدء.</p></details>
       <details><summary>هل يمكنني الحصول على تمويل جديد وعليّ متعثرات؟</summary><p>نبدأ بسداد المتعثرات وتحديث سجلك في سمة، ثم نساعدك في التقديم على تمويل جديد. الموافقة النهائية لجهة التمويل.</p></details>
       <details><summary>هل تقدمون قروضاً مباشرة؟</summary><p>لا، نحن جهة استشارية تساعدك في السداد والتسوية والتقديم على التمويل، ولسنا جهة إقراض.</p></details>
@@ -110,7 +163,10 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">© 2026 سكور السداد — جهة استشارية وليست جهة إقراض</div>
+  <div class="wrap">
+    <a href="#" class="logo logo--footer" aria-label="سكور السداد"><img src="assets/img/logo.svg" alt="" width="34" height="34"><span>سكور السداد</span></a>
+    <p>© 2026 سكور السداد — جهة استشارية وليست جهة إقراض</p>
+  </div>
 </footer>
 
 <!-- Sticky contact: floating on desktop, bottom bar on mobile -->
@@ -119,8 +175,8 @@
   <a class="fab__call" data-contact="phone" href="tel:+966507640903" aria-label="اتصل بنا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
 </div>
 <nav class="mobile-bar" aria-label="تواصل سريع">
-  <a class="btn btn--brand" data-contact="phone" href="tel:+966507640903">اتصال</a>
-  <a class="btn btn--whatsapp" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener">واتساب</a>
+  <a class="btn btn--brand" data-contact="phone" href="tel:+966507640903"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصال</a>
+  <a class="btn btn--whatsapp" data-contact="whatsapp" href="https://wa.me/966567076890" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>واتساب</a>
 </nav>
 
 </body>
